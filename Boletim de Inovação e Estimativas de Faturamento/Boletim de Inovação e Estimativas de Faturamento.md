@@ -209,12 +209,12 @@ Esta seção propõe setores com barreiras de entrada mais baixas para investido
 ---
 
 ### Feiras, Eventos e Cursos
-- [Details not fully extracted from document, but includes various courses and events for entrepreneurs - refer to original PDF for specifics.]
+- [TO DO]
 
 ---
 
 ### Estudos e Pesquisas
-- [Details not fully extracted from document, but includes research expositions - refer to original PDF for specifics.]
+- [TO DO]
 
 ---
 
