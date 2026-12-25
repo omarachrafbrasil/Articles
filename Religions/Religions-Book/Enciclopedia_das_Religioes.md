@@ -2,7 +2,7 @@
 File: Enciclopedia_das_Religioes.md
 Author: Omar Achraf
 Date: 2025-08-06   Updated: 2026-12-25
-Version: 3.4
+Version: 3.7
 Description: Encyclopedia of world religions, spiritual traditions and sacred books.
 Extra files (same folder): Religions_capa.png, Religions_qr_pix.png, Religions_fig1_fases.png, Religions_fig2_tradicoes.png
 -->
@@ -39,11 +39,13 @@ Extra files (same folder): Religions_capa.png, Religions_qr_pix.png, Religions_f
 
 ## Nota do autor
 
-**Não sou teólogo.** Também não sou historiador, antropólogo nem sacerdote de nenhuma das religiões tratadas aqui. Sou um leitor curioso que quis entender, em um só lugar, no que a humanidade acreditou e acredita.
+**Não sou teólogo.** Também não sou historiador, antropólogo nem sacerdote de nenhuma das religiões tratadas aqui. Venho da Engenharia de Computação e sou um leitor curioso que quis entender, em um só lugar, no que a humanidade acreditou e acredita.
 
-**Usei inteligência artificial** para pesquisar, organizar e redigir este material. Fiz isso porque queria ter logo um texto que reunisse o que está espalhado em centenas de livros e páginas, e organizá-lo em um PDF gratuito, que qualquer pessoa pudesse ler.
+Foram cerca de quinze meses juntando leituras, dúvidas e anotações. Para transformar isso em texto, **usei inteligência artificial** na pesquisa, na organização e na redação. Fiz isso porque queria reunir o que está espalhado em centenas de livros e páginas em um PDF gratuito, que qualquer pessoa pudesse ler.
 
 Isso tem uma consequência que o leitor precisa conhecer. A ferramenta ajuda muito e também erra. Houve esforço para conferir datas, separar fato de tradição e indicar fontes, mas o texto não passou por revisão de especialistas. **Trate-o como ponto de partida, e não como autoridade.** Para estudo acadêmico, citação ou decisão pessoal importante, confira nas obras indicadas nas [Referências](#referências) e converse com quem vive cada tradição.
+
+**Esta enciclopédia não é completa, nem poderia ser.** Faltam tradições, livros e vozes. A ausência de uma religião não é juízo sobre o seu valor.
 
 Se alguma passagem descrever mal a sua fé, a falha é do texto, e não intenção de ofender. Correções são bem-vindas.
 
@@ -53,13 +55,15 @@ O material é gratuito. Quem quiser apoiar encontra na capa um QR code para doa�
 
 ## Apresentação
 
-Desde os primeiros enterros cuidados até as comunidades digitais, seres humanos procuram o que está além do que veem. Esta obra reúne essas buscas: quem as iniciou, o que ensinam, que livros deixaram, como se transformaram e o que têm em comum.
+Desde os primeiros enterros cuidados até as comunidades digitais, seres humanos procuram o que está além do que veem. Esta enciclopédia reúne essas buscas: quem as iniciou, o que ensinam, que livros deixaram, como se transformaram e o que têm em comum.
+
+Apesar da amplitude do título, esta enciclopédia não pretende, nem poderia, esgotar todas as religiões, escolas filosóficas e textos sagrados que já existiram. É um recorte amplo e heterogêneo: reúne grandes tradições mundiais, matrizes indígenas e africanas, religiões formadas no Brasil, filosofias antigas e debates atuais sobre a consciência. É um mapa de portas de entrada, e não um catálogo definitivo da experiência humana.
 
 Ela não defende nem refuta nenhuma crença. Onde há prova, informa. Onde há debate, mostra os lados. Onde não se sabe, diz que não se sabe.
 
 Há, porém, um propósito declarado: mostrar que a história religiosa da humanidade é muito mais rica do que aquela que cada um de nós recebeu em casa, e que conhecer as outras é um direito de quem chega ao mundo.
 
-## Como ler este livro
+## Como ler esta enciclopédia
 
 | Etapa | Partes | Como ler |
 |---|---|---|
@@ -69,13 +73,15 @@ Há, porém, um propósito declarado: mostrar que a história religiosa da human
 
 No início de cada capítulo há uma síntese. A linha **Ligações** indica leituras que complementam o tema; quando ela não aparece, o capítulo pode ser lido sozinho.
 
+**Sobre as datas nos títulos.** O ano indica o começo da tradição, do texto ou do período. A abreviatura "c." quer dizer "por volta de". Tradições orais não recebem data de origem quando ela não é conhecida. Se os especialistas divergem, o capítulo explica.
+
 **Se você tem pouco tempo:** Parte I, capítulo [104](#cap-104), capítulo [105](#cap-105) e Parte XIV.
 
 ---
 
 ## Sumário
 
-[Nota do autor](#nota-do-autor) · [Apresentação](#apresentação) · [Como ler este livro](#como-ler-este-livro)
+[Nota do autor](#nota-do-autor) · [Apresentação](#apresentação) · [Como ler esta enciclopédia](#como-ler-esta-enciclopédia) · [Conclusão](#cap-125)
 
 **[Parte I: Antes de começar](#parte-1)**
 
@@ -208,15 +214,15 @@ No início de cada capítulo há uma síntese. A linha **Ligações** indica lei
 **[Parte XI: Os livros sagrados](#parte-11)**
 
 - [Capítulo 99: Os livros das tradições abraâmicas](#cap-99)
-    - [Torá – c. séculos VI a IV a.C.](#livro-torá), [Tanakh – c. séculos XII a II a.C.](#livro-tanakh), [Livro de Enoque – c. séculos III a.C. a I d.C.](#livro-livro-de-enoque), [Talmude – c. 200 a 600](#livro-talmude), [Zohar – c. 1280](#livro-zohar), [Bíblia – c. séculos XII a.C. a II d.C.](#livro-bíblia), [Bíblia: Antigo Testamento – c. séculos XII a I a.C.](#livro-bíblia-antigo-testamento), [Bíblia: Novo Testamento – c. 50 a 120](#livro-bíblia-novo-testamento), [Evangelhos apócrifos – c. séculos II a V](#livro-evangelhos-apócrifos), [Kebra Nagast – c. século XIV](#livro-kebra-nagast), [Ginza Rabba – c. século VII](#livro-ginza-rabba), [Alcorão – 610 a 632](#livro-alcorão), [Hadiths – século IX](#livro-hadiths), [Sira – c. 760](#livro-sira), [Kitáb-i-Aqdas – 1873](#livro-kitáb-i-aqdas), [Livro de Mórmon – 1830](#livro-livro-de-mórmon)
+    - [Torá – c. séculos VI a IV a.C.](#livro-torá), [Tanakh – c. séculos XII a II a.C.](#livro-tanakh), [Livro de Enoque – c. séculos III a.C. a I d.C.](#livro-livro-de-enoque), [Talmude – c. 200 a 600](#livro-talmude), [Zohar – c. 1280](#livro-zohar), [Bíblia – c. séculos XII a.C. a II d.C.](#livro-bíblia), [Bíblia: Antigo Testamento – c. séculos XII a I a.C.](#livro-bíblia-antigo-testamento), [Bíblia: Novo Testamento – c. 50 a 120](#livro-bíblia-novo-testamento), [Evangelhos apócrifos – c. séculos II a V](#livro-evangelhos-apócrifos), [Kebra Nagast – c. século XIV](#livro-kebra-nagast), [Ginza Rabba – c. século VII](#livro-ginza-rabba), [Alcorão – 610 a 632](#livro-alcorão), [Hadiths – século IX](#livro-hadiths), [Sira – c. 760](#livro-sira), [Nahj al-Balagha – c. 1000](#livro-nahj-al-balagha), [Kitáb-i-Aqdas – 1873](#livro-kitáb-i-aqdas), [Livro de Mórmon – 1830](#livro-livro-de-mórmon)
 - [Capítulo 100: Os livros da Índia e do Irã](#cap-100)
-    - [Vedas – c. 1500 a 500 a.C.](#livro-vedas), [Upanishads – c. 800 a 200 a.C.](#livro-upanishads), [Bhagavad Gita – c. século II a.C.](#livro-bhagavad-gita), [Mahabharata e Ramayana – c. séculos V a.C. a IV d.C.](#livro-mahabharata-e-ramayana), [Puranas – c. 300 a 1000](#livro-puranas), [Leis de Manu – c. século II a.C. a III d.C.](#livro-leis-de-manu), [Yoga Sutras – c. século IV](#livro-yoga-sutras), [Tripitaka – c. século I a.C.](#livro-tripitaka), [Dhammapada – c. século III a.C.](#livro-dhammapada), [Sutras Budistas – c. séculos I a.C. a V d.C.](#livro-sutras-budistas), [Livro Tibetano dos Mortos – c. século XIV](#livro-livro-tibetano-dos-mortos), [Ágamas Jainistas – século V](#livro-ágamas-jainistas), [Guru Granth Sahib – 1604](#livro-guru-granth-sahib), [Avesta – c. 1200 a.C.](#livro-avesta)
+    - [Vedas – c. 1500 a 500 a.C.](#livro-vedas), [Upanishads – c. 800 a 200 a.C.](#livro-upanishads), [Bhagavad Gita – c. século II a.C.](#livro-bhagavad-gita), [Brahma Sutras – c. séculos II a.C. a V d.C.](#livro-brahma-sutras), [Mahabharata e Ramayana – c. séculos V a.C. a IV d.C.](#livro-mahabharata-e-ramayana), [Puranas – c. 300 a 1000](#livro-puranas), [Leis de Manu – c. século II a.C. a III d.C.](#livro-leis-de-manu), [Tirukkural – c. séculos I a.C. a V d.C.](#livro-tirukkural), [Yoga Sutras – c. século IV](#livro-yoga-sutras), [Tripitaka – c. século I a.C.](#livro-tripitaka), [Dhammapada – c. século III a.C.](#livro-dhammapada), [Sutras Budistas – c. séculos I a.C. a V d.C.](#livro-sutras-budistas), [Livro Tibetano dos Mortos – c. século XIV](#livro-livro-tibetano-dos-mortos), [Ágamas Jainistas – século V](#livro-ágamas-jainistas), [Guru Granth Sahib – 1604](#livro-guru-granth-sahib), [Avesta – c. 1200 a.C.](#livro-avesta)
 - [Capítulo 101: Os livros da China e do Japão](#cap-101)
-    - [Analectos – c. séculos V a II a.C.](#livro-analectos), [Mêncio – c. século IV a.C.](#livro-mêncio), [Cinco Clássicos Confucionistas – século II a.C.](#livro-cinco-clássicos-confucionistas), [Tao Te Ching – c. 300 a.C.](#livro-tao-te-ching), [Zhuangzi – séculos IV e III a.C.](#livro-zhuangzi), [I Ching – c. século IX a.C.](#livro-i-ching), [Kojiki – 712](#livro-kojiki), [Nihon Shoki – 720](#livro-nihon-shoki)
+    - [Analectos – c. séculos V a II a.C.](#livro-analectos), [Mêncio – c. século IV a.C.](#livro-mêncio), [Cinco Clássicos Confucionistas – século II a.C.](#livro-cinco-clássicos-confucionistas), [Tao Te Ching – c. 300 a.C.](#livro-tao-te-ching), [Zhuangzi – séculos IV e III a.C.](#livro-zhuangzi), [I Ching – c. século IX a.C.](#livro-i-ching), [Sutra da Plataforma – c. século VIII](#livro-sutra-da-plataforma), [Kojiki – 712](#livro-kojiki), [Nihon Shoki – 720](#livro-nihon-shoki)
 - [Capítulo 102: Os livros do espiritismo](#cap-102)
     - [O Livro dos Espíritos – 1857](#livro-o-livro-dos-espíritos), [O Livro dos Médiuns – 1861](#livro-o-livro-dos-médiuns), [O Evangelho Segundo o Espiritismo – 1864](#livro-o-evangelho-segundo-o-espiritismo), [O Céu e o Inferno – 1865](#livro-o-céu-e-o-inferno), [A Gênese – 1868](#livro-a-gênese)
 - [Capítulo 103: Livros da Antiguidade, das Américas e da tradição oral](#cap-103)
-    - [Textos das Pirâmides – c. 2350 a.C.](#livro-textos-das-pirâmides), [Enuma Elish – c. século XII a.C.](#livro-enuma-elish), [Atrahasis – c. 1700 a.C.](#livro-atrahasis), [Epopeia de Gilgámesh – c. 1200 a.C.](#livro-epopeia-de-gilgámesh), [Livro dos Mortos egípcio – c. 1550 a.C.](#livro-livro-dos-mortos-egípcio), [Ciclo de Baal – c. século XIV a.C.](#livro-ciclo-de-baal), [Teogonia – c. 700 a.C.](#livro-teogonia), [Meditações e Manual de Epicteto – c. 125 e c. 170 a 180](#livro-meditações-e-manual-de-epicteto), [Eddas – século XIII](#livro-eddas), [Popol Vuh – c. 1550](#livro-popol-vuh), [Manuscrito de Huarochirí – c. 1608](#livro-manuscrito-de-huarochirí), [Livros de Chilam Balam – séculos XVII e XVIII](#livro-livros-de-chilam-balam), [Corpus de Ifá – tradição oral](#livro-corpus-de-ifá), [Kumulipo – c. 1700](#livro-kumulipo)
+    - [Textos das Pirâmides – c. 2350 a.C.](#livro-textos-das-pirâmides), [Enuma Elish – c. século XII a.C.](#livro-enuma-elish), [Atrahasis – c. 1700 a.C.](#livro-atrahasis), [Epopeia de Gilgámesh – c. 1200 a.C.](#livro-epopeia-de-gilgámesh), [Livro dos Mortos egípcio – c. 1550 a.C.](#livro-livro-dos-mortos-egípcio), [Ciclo de Baal – c. século XIV a.C.](#livro-ciclo-de-baal), [Teogonia – c. 700 a.C.](#livro-teogonia), [Meditações e Manual de Epicteto – c. 125 e c. 170 a 180](#livro-meditações-e-manual-de-epicteto), [Eddas – século XIII](#livro-eddas), [Popol Vuh – c. 1550](#livro-popol-vuh), [Manuscrito de Huarochirí – c. 1608](#livro-manuscrito-de-huarochirí), [Livros de Chilam Balam – séculos XVII e XVIII](#livro-livros-de-chilam-balam), [Corpus de Ifá – tradição oral](#livro-corpus-de-ifá), [Orikis e hinários: a palavra cantada – tradição oral e século XX](#livro-orikis-e-hinários-a-palavra-cantada), [Kumulipo – c. 1700](#livro-kumulipo)
 
 **[Parte XII: Comparar as respostas](#parte-12)**
 
@@ -247,7 +253,7 @@ No início de cada capítulo há uma síntese. A linha **Ligações** indica lei
 - [Capítulo 122: Faz bem acreditar?](#cap-122)
 - [Capítulo 123: Cremos no que nos foi apresentado](#cap-123)
 - [Capítulo 124: Para onde caminha a fé – 2026 em diante](#cap-124)
-- [Capítulo 125: Muitas histórias, uma humanidade](#cap-125)
+- [Capítulo 125: Conclusão: muitas histórias, uma humanidade](#cap-125)
 
 **[Apêndices](#apêndices)**
 
@@ -256,7 +262,6 @@ No início de cada capítulo há uma síntese. A linha **Ligações** indica lei
 - [Áreas de conhecimento relacionadas](#áreas-de-conhecimento-relacionadas)
 - [Índice remissivo](#índice-remissivo)
 - [Referências](#referências)
-- [Pendências e notas da edição](#pendências-e-notas-da-edição)
 
 ---
 
@@ -324,7 +329,7 @@ A ciência cognitiva da religião acrescentou outra hipótese. A mente humana de
 
 ### O que levar deste capítulo
 
-As respostas mudam conforme o lugar e a época. As perguntas se repetem. Um caçador do Paleolítico, uma sacerdotisa de Ur, um monge tibetano, uma ialorixá de Salvador e um físico ateu de hoje olham para o mesmo céu e para a mesma morte. Este livro conta o que cada povo respondeu.
+As respostas mudam conforme o lugar e a época. As perguntas se repetem. Um caçador do Paleolítico, uma sacerdotisa de Ur, um monge tibetano, uma ialorixá de Salvador e um físico ateu de hoje olham para o mesmo céu e para a mesma morte. Esta enciclopédia conta o que cada povo respondeu.
 
 ---
 
@@ -345,7 +350,7 @@ Cada definição deixa algo de fora. A de Tylor tem dificuldade com formas do bu
 
 A própria palavra tem história. O latim *religio* significava algo como escrúpulo ou cuidado ritual, e sua etimologia é discutida desde a Antiguidade: Cícero a ligava a *relegere* (reler, observar com atenção) e Lactâncio a *religare* (religar). Muitos povos não têm em sua língua um termo equivalente, porque o que chamamos de religião não era, para eles, uma área separada da vida.
 
-**Nesta obra**, religião é um conjunto de crenças, práticas, narrativas, valores e instituições pelo qual uma comunidade se relaciona com aquilo que considera sagrado, último ou transcendente.
+**Nesta enciclopédia**, religião é um conjunto de crenças, práticas, narrativas, valores e instituições pelo qual uma comunidade se relaciona com aquilo que considera sagrado, último ou transcendente.
 
 ### As sete dimensões
 
@@ -415,7 +420,7 @@ Friedrich Max Müller, um dos fundadores do estudo comparado, dizia que quem con
 3. **Semelhança não é parentesco.** Dois povos podem contar histórias parecidas porque uma influenciou a outra, porque ambas vieram de fonte comum ou porque seres humanos parecidos enfrentam problemas parecidos. Cada caso exige prova.
 4. **Separar o que a fé afirma do que a história consegue mostrar.** "Os cristãos creem que Jesus ressuscitou" é um fato histórico sobre os cristãos. A ressurreição em si é matéria de fé, fora do alcance do método histórico.
 
-### Os níveis de certeza usados nesta obra
+### Os níveis de certeza usados nesta enciclopédia
 
 | Nível | Significado | Exemplo |
 |---|---|---|
@@ -510,7 +515,7 @@ Use este capítulo como mapa. Cada ficha diz o mínimo e aponta onde está o des
 
 A existência de um único Deus, a aliança entre Deus e Israel, a importância da lei moral, da justiça, da responsabilidade individual e coletiva e da observância dos mandamentos.
 
-**Continue em:** capítulos [26](#cap-26), [27](#cap-27), [28](#cap-28). **Livros:** [Torá](#livro-torá), [Tanakh](#livro-tanakh), [Talmude](#livro-talmude).
+**Continue em:** capítulos [26](#cap-26), [27](#cap-27), [28](#cap-28). **Livros:** [Torá](#livro-torá), [Tanakh](#livro-tanakh), [Livro de Enoque](#livro-livro-de-enoque), [Talmude](#livro-talmude), [Zohar](#livro-zohar).
 
 ### Cristianismo – c. 30 d.C.
 
@@ -574,7 +579,7 @@ A existência de um único Deus, a aliança entre Deus e Israel, a importância 
 
 A salvação por meio de Jesus Cristo, amor ao próximo, perdão, caridade, arrependimento e vida eterna.
 
-**Continue em:** capítulos [29](#cap-29), [30](#cap-30), [31](#cap-31), [32](#cap-32), [33](#cap-33). **Livros:** [Bíblia](#livro-bíblia), [Bíblia: Antigo Testamento](#livro-bíblia-antigo-testamento), [Bíblia: Novo Testamento](#livro-bíblia-novo-testamento).
+**Continue em:** capítulos [29](#cap-29), [30](#cap-30), [31](#cap-31), [32](#cap-32), [33](#cap-33). **Livros:** [Bíblia](#livro-bíblia), [Bíblia: Antigo Testamento](#livro-bíblia-antigo-testamento), [Bíblia: Novo Testamento](#livro-bíblia-novo-testamento), [Evangelhos apócrifos](#livro-evangelhos-apócrifos).
 
 ### Islã – 610
 
@@ -601,7 +606,7 @@ A salvação por meio de Jesus Cristo, amor ao próximo, perdão, caridade, arre
 
 Submissão à vontade de Deus, prática dos Cinco Pilares, responsabilidade moral e preparação para o julgamento final.
 
-**Continue em:** capítulos [34](#cap-34), [35](#cap-35). **Livros:** [Alcorão](#livro-alcorão), [Hadiths](#livro-hadiths), [Sira](#livro-sira).
+**Continue em:** capítulos [34](#cap-34), [35](#cap-35). **Livros:** [Alcorão](#livro-alcorão), [Hadiths](#livro-hadiths), [Sira](#livro-sira), [Nahj al-Balagha](#livro-nahj-al-balagha).
 
 ### Hinduísmo – c. 1500 a.C.
 
@@ -630,7 +635,7 @@ Não possui fundador único.
 
 Karma, dharma, reencarnação, libertação espiritual (moksha) e união com a realidade suprema.
 
-**Continue em:** capítulos [37](#cap-37), [38](#cap-38), [39](#cap-39). **Livros:** [Vedas](#livro-vedas), [Upanishads](#livro-upanishads), [Bhagavad Gita](#livro-bhagavad-gita).
+**Continue em:** capítulos [37](#cap-37), [38](#cap-38), [39](#cap-39). **Livros:** [Vedas](#livro-vedas), [Upanishads](#livro-upanishads), [Bhagavad Gita](#livro-bhagavad-gita), [Brahma Sutras](#livro-brahma-sutras), [Mahabharata e Ramayana](#livro-mahabharata-e-ramayana), [Puranas](#livro-puranas), [Leis de Manu](#livro-leis-de-manu), [Tirukkural](#livro-tirukkural), [Yoga Sutras](#livro-yoga-sutras).
 
 ### Budismo – c. século V a.C.
 
@@ -656,7 +661,7 @@ Não possui deus criador central.
 
 Superação do sofrimento por meio da compreensão da mente, prática ética, meditação e busca da iluminação.
 
-**Continue em:** capítulos [40](#cap-40), [41](#cap-41). **Livros:** [Tripitaka](#livro-tripitaka), [Sutras Budistas](#livro-sutras-budistas).
+**Continue em:** capítulos [40](#cap-40), [41](#cap-41). **Livros:** [Tripitaka](#livro-tripitaka), [Dhammapada](#livro-dhammapada), [Sutras Budistas](#livro-sutras-budistas), [Livro Tibetano dos Mortos](#livro-livro-tibetano-dos-mortos), [Sutra da Plataforma](#livro-sutra-da-plataforma).
 
 ### Sikhismo – 1499
 
@@ -752,7 +757,7 @@ A luta entre verdade e mentira, bem e mal, e a responsabilidade moral humana.
 
 Virtude, educação, harmonia social, respeito familiar e ética pública.
 
-**Continue em:** capítulo [44](#cap-44). **Livros:** [Analectos](#livro-analectos), [Cinco Clássicos Confucionistas](#livro-cinco-clássicos-confucionistas).
+**Continue em:** capítulo [44](#cap-44). **Livros:** [Analectos](#livro-analectos), [Mêncio](#livro-mêncio), [Cinco Clássicos Confucionistas](#livro-cinco-clássicos-confucionistas).
 
 ### Taoismo – c. século IV a.C.
 
@@ -889,7 +894,7 @@ São centenas de tradições. A de matriz iorubá possui um corpus oral estrutur
 - Culto aos ancestrais
 - Espíritos da natureza
 
-**Continue em:** capítulos [52](#cap-52), [53](#cap-53). **Livros:** [Corpus de Ifá](#livro-corpus-de-ifá).
+**Continue em:** capítulos [52](#cap-52), [53](#cap-53). **Livros:** [Corpus de Ifá](#livro-corpus-de-ifá), [Orikis e hinários: a palavra cantada](#livro-orikis-e-hinários-a-palavra-cantada).
 
 ### Religiões indígenas das Américas – anteriores a 1500
 
@@ -904,7 +909,7 @@ São centenas de povos e línguas. Não existe uma religião indígena única. A
 - Ancestralidade
 - Cosmologias próprias
 
-**Continue em:** capítulos [47](#cap-47), [48](#cap-48), [49](#cap-49), [50](#cap-50). **Livros:** [Popol Vuh](#livro-popol-vuh).
+**Continue em:** capítulos [47](#cap-47), [48](#cap-48), [49](#cap-49), [50](#cap-50). **Livros:** [Popol Vuh](#livro-popol-vuh), [Livros de Chilam Balam](#livro-livros-de-chilam-balam), [Manuscrito de Huarochirí](#livro-manuscrito-de-huarochirí).
 
 ---
 
@@ -1027,7 +1032,7 @@ Animismo não é adoração de objetos nem pampsiquismo (capítulo [118](#cap-11
 
 > **Em síntese.** Clãs, animais e plantas: a ligação simbólica entre grupo e natureza.
 >
-> **Ligações:** [Capítulo 51: Oceania: aborígenes, polinésios e melanésios – c. 50.000 a.C.](#cap-51).
+> **Ligações:** [Capítulo 51: Oceania: aborígenes, polinésios e melanésios – c. 50.000 a.C.](#cap-51)
 
 ### Resumo
 
@@ -1432,7 +1437,7 @@ O mundo inferior é poeira e penumbra para todos, com poucas exceções. Melhora
 
 > **Em síntese.** Continuidade e reinterpretação dos deuses sumérios sob um império.
 >
-> **Ligações:** [Capítulo 14: A religião suméria – c. 3500 a.C.](#cap-14).
+> **Ligações:** [Capítulo 14: A religião suméria – c. 3500 a.C.](#cap-14)
 
 ### Quadro-resumo
 
@@ -1501,7 +1506,7 @@ O império caiu por volta de 2154 a.C., com invasões dos gútios, revoltas e, s
 
 > **Em síntese.** Marduque, o Enuma Elish, Gilgámesh e a observação do céu.
 >
-> **Ligações:** [Capítulo 14: A religião suméria – c. 3500 a.C.](#cap-14).
+> **Ligações:** [Capítulo 14: A religião suméria – c. 3500 a.C.](#cap-14)
 
 ### Quadro-resumo
 
@@ -1575,7 +1580,7 @@ Para o exílio judeu, a cidade foi cativeiro e também escola. A torre de Babel 
 
 > **Em síntese.** Assur, a realeza, os presságios e as bibliotecas.
 >
-> **Ligações:** [Capítulo 16: A religião babilônica – c. 1894 a.C.](#cap-16).
+> **Ligações:** [Capítulo 16: A religião babilônica – c. 1894 a.C.](#cap-16)
 
 ### Quadro-resumo
 
@@ -1763,7 +1768,7 @@ Escravos em massa não ergueram as pirâmides: os túmulos dos trabalhadores e s
 
 > **Em síntese.** El, Baal, Aserá e os textos de Ugarit.
 >
-> **Ligações:** [Capítulo 26: O antigo Israel e a formação do judaísmo – c. 1200 a.C.](#cap-26).
+> **Ligações:** [Capítulo 26: O antigo Israel e a formação do judaísmo – c. 1200 a.C.](#cap-26)
 
 ### Quadro-resumo
 
@@ -1962,7 +1967,7 @@ Depois de Alexandre, os deuses se misturaram. **Serápis** foi criado no Egito u
 
 > **Em síntese.** Estoicos, epicuristas, cínicos, pitagóricos, neoplatônicos e herméticos: escolas que ofereciam sentido, disciplina e consolo, e marcaram as religiões.
 >
-> **Ligações:** [Capítulo 21: A religião da Grécia antiga – c. 1400 a.C.](#cap-21).
+> **Ligações:** [Capítulo 21: A religião da Grécia antiga – c. 1400 a.C.](#cap-21)
 
 ### Por que filósofos em um livro de religiões
 
@@ -2025,7 +2030,7 @@ Textos gregos escritos no Egito entre os séculos II e III e atribuídos a **Her
 
 ### Parentes distantes
 
-Outras tradições deste livro também ficam entre filosofia e religião: o confucionismo e o taoismo antigos, as escolas hindus de Samkhya e Vedanta, o budismo em certas leituras. A separação rígida entre as duas palavras é um hábito moderno e ocidental.
+Outras tradições desta enciclopédia também ficam entre filosofia e religião: o confucionismo e o taoismo antigos, as escolas hindus de Samkhya e Vedanta, o budismo em certas leituras. A separação rígida entre as duas palavras é um hábito moderno e ocidental.
 
 ---
 
@@ -2158,7 +2163,7 @@ Em inglês, terça, quarta, quinta e sexta ainda trazem Tyr, Odin, Thor e Frigg.
 
 > **Em síntese.** Conhecimento salvador, luz contra trevas e uma comunidade que venera João Batista.
 >
-> **Ligações:** [Capítulo 29: O surgimento do cristianismo – c. 30 d.C.](#cap-29).
+> **Ligações:** [Capítulo 29: O surgimento do cristianismo – c. 30 d.C.](#cap-29)
 
 ### Quadro-resumo
 
@@ -2200,7 +2205,7 @@ Ordem livre. Judaísmo, cristianismo e islã formam blocos que ganham quando lid
 
 > **Em síntese.** Patriarcas, Êxodo, Templo, profetas e exílio.
 >
-> **Ligações:** [Capítulo 19: As religiões de Canaã e da Fenícia – c. 2000 a.C.](#cap-19).
+> **Ligações:** [Capítulo 19: As religiões de Canaã e da Fenícia – c. 2000 a.C.](#cap-19)
 
 ### Quadro-resumo
 
@@ -2272,7 +2277,7 @@ Parar um dia em sete, inclusive para escravos, estrangeiros e animais, é talvez
 
 > **Em síntese.** Reconstrução, grupos religiosos e o ambiente em que nasceu Jesus.
 >
-> **Ligações:** [Capítulo 26: O antigo Israel e a formação do judaísmo – c. 1200 a.C.](#cap-26).
+> **Ligações:** [Capítulo 26: O antigo Israel e a formação do judaísmo – c. 1200 a.C.](#cap-26)
 
 ### Quadro-resumo
 
@@ -2349,7 +2354,7 @@ A revolta de 66 terminou em 70, com Jerusalém em chamas. **Massada** resistiu a
 
 > **Em síntese.** Como uma religião sem Templo se reinventou, da Mishná às correntes atuais.
 >
-> **Ligações:** [Capítulo 27: O judaísmo do Segundo Templo – 516 a.C. a 70 d.C.](#cap-27).
+> **Ligações:** [Capítulo 27: O judaísmo do Segundo Templo – 516 a.C. a 70 d.C.](#cap-27)
 
 ### Quadro-resumo
 
@@ -2487,7 +2492,7 @@ O sociólogo **Rodney Stark** destacou a ajuda mútua em epidemias, a acolhida a
 
 > **Em síntese.** Perseguições, Constantino, concílios e a formação do cânon.
 >
-> **Ligações:** [Capítulo 29: O surgimento do cristianismo – c. 30 d.C.](#cap-29).
+> **Ligações:** [Capítulo 29: O surgimento do cristianismo – c. 30 d.C.](#cap-29)
 
 ### Quadro-resumo
 
@@ -3055,7 +3060,7 @@ Por volta de 500 a.C., renunciantes errantes, os *shramanas*, abandonam casa e r
 
 > **Em síntese.** Deuses, épicos e caminhos espirituais.
 >
-> **Ligações:** [Capítulo 37: As origens do hinduísmo e a religião védica – c. 1500 a.C.](#cap-37).
+> **Ligações:** [Capítulo 37: As origens do hinduísmo e a religião védica – c. 1500 a.C.](#cap-37)
 
 ### Quadro-resumo
 
@@ -3148,7 +3153,7 @@ Quatro fins são legítimos: *dharma*, dever; *artha*, prosperidade; *kama*, pra
 
 > **Em síntese.** Seis maneiras de pensar a realidade e a libertação.
 >
-> **Ligações:** [Capítulo 37: As origens do hinduísmo e a religião védica – c. 1500 a.C.](#cap-37).
+> **Ligações:** [Capítulo 37: As origens do hinduísmo e a religião védica – c. 1500 a.C.](#cap-37)
 
 ### Quadro-resumo
 
@@ -3350,7 +3355,7 @@ Na *sangha*, um barbeiro ordenado antes de príncipes recebia a reverência dele
 
 > **Em síntese.** Theravada, Mahayana e Vajrayana na Ásia.
 >
-> **Ligações:** [Capítulo 40: O surgimento do budismo – c. século V a.C.](#cap-40).
+> **Ligações:** [Capítulo 40: O surgimento do budismo – c. século V a.C.](#cap-40)
 
 ### Quadro-resumo
 
@@ -5169,7 +5174,7 @@ Cada uma possui história própria e combina diferentes influências.
 
 ### Principais tradições que serão aprofundadas
 
-Têm capítulo ou seção própria nesta obra:
+Têm capítulo ou seção própria nesta enciclopédia:
 
 - Yorùbá
 - Vodun
@@ -21792,7 +21797,7 @@ Religiões nascem, em geral, longe dos olhos dos historiadores. Aqui há um caso
 
 - **A Força.** No curta canadense *21-87* (1963), de **Arthur Lipsett**, ouve-se uma conversa em que **Roman Kroitor** diz que muita gente, ao contemplar a natureza, percebe alguma força por trás das coisas e a chama de Deus. Lucas viu o filme muitas vezes na faculdade e reconheceu que o nome vem dali ([National Film Board do Canadá](https://blog.nfb.ca/blog/2015/12/16/21-87-star-wars/); [SlashFilm](https://www.slashfilm.com/557016/21-87-short-film-star-wars/)). Ele também observou que a ideia de uma força vital é muito mais antiga que o curta.
 - **Jedi.** Há duas explicações: *jidaigeki*, os dramas de época japoneses, ou *Jed* e *Jeddak*, títulos de chefes em Burroughs ([Today I Found Out](https://www.todayifoundout.com/index.php/2014/09/origins-jedi-star-wars-stuff/)). Nenhuma está documentada de modo definitivo.
-- **Sith.** Nos livros de Burroughs, *sith* é um grande inseto predador de Marte ([SciFiNow](https://www.scifinow.co.uk/cinema/john-carter-versus-star-wars/)). A coincidência é forte, e a ligação é provável, mas não se localizou, para esta edição, declaração de Lucas que a confirme.
+- **Sith.** Nos livros de Burroughs, *sith* é um grande inseto predador de Marte ([SciFiNow](https://www.scifinow.co.uk/cinema/john-carter-versus-star-wars/)). A coincidência é forte, e a ligação é provável, mas não se localizou, declaração de Lucas que a confirme.
 
 ### Os princípios dos Jedi
 
@@ -21825,7 +21830,7 @@ Foi escrito por **David Gaider** para o videogame *Knights of the Old Republic*,
 | Liberdade sem laços | Romper toda corrente, inclusive a do dever | A *hýbris* dos gregos |
 | Dois, um mestre e um aprendiz | O aprendiz supera o mestre destruindo-o | Mitos de sucessão, como Cronos e Zeus |
 
-Os paralelos da última coluna, nas duas tabelas, são comparações deste livro, e não influências confirmadas por Lucas.
+Os paralelos da última coluna, nas duas tabelas, são comparações desta enciclopédia, e não influências confirmadas por Lucas.
 
 **O engano dos Sith e o limite dos Jedi.** A história mostra que quem busca poder para não perder nada perde tudo. Mostra também que os Jedi erraram: a ordem ficou rígida, e Anakin não achou com quem falar do medo que sentia. Vader só se salva quando ama o filho mais que o poder. Reprimir não é o mesmo que compreender, e um mestre budista ou um padre do deserto diria isso com facilidade.
 
@@ -21926,11 +21931,11 @@ Obra de consulta. Cada ficha é independente.
 
 ## Capítulo 99: Os livros das tradições abraâmicas
 
-> **Em síntese.** Torá, Tanakh, Enoque, Talmude, Zohar, Bíblia com Antigo e Novo Testamento livro por livro, apócrifos, Alcorão, Hadiths, Sira, Kitáb-i-Aqdas e Livro de Mórmon: a essência de cada um, parte por parte.
+> **Em síntese.** 17 fichas de consulta: a essência de cada livro, parte por parte.
 
 Cada livro aparece na mesma ordem: a essência em uma frase, a ficha, o contexto, o conteúdo parte por parte, as passagens que vale conhecer, as ideias centrais, a influência, as interpretações e um conselho de leitura. As passagens estão em paráfrase, e não em citação literal. Nenhum resumo substitui o texto.
 
-**Neste capítulo:** [Torá](#livro-torá), [Tanakh](#livro-tanakh), [Livro de Enoque](#livro-livro-de-enoque), [Talmude](#livro-talmude), [Zohar](#livro-zohar), [Bíblia](#livro-bíblia), [Bíblia: Antigo Testamento](#livro-bíblia-antigo-testamento), [Bíblia: Novo Testamento](#livro-bíblia-novo-testamento), [Evangelhos apócrifos](#livro-evangelhos-apócrifos), [Kebra Nagast](#livro-kebra-nagast), [Ginza Rabba](#livro-ginza-rabba), [Alcorão](#livro-alcorão), [Hadiths](#livro-hadiths), [Sira](#livro-sira), [Kitáb-i-Aqdas](#livro-kitáb-i-aqdas), [Livro de Mórmon](#livro-livro-de-mórmon).
+**Neste capítulo:** [Torá](#livro-torá), [Tanakh](#livro-tanakh), [Livro de Enoque](#livro-livro-de-enoque), [Talmude](#livro-talmude), [Zohar](#livro-zohar), [Bíblia](#livro-bíblia), [Bíblia: Antigo Testamento](#livro-bíblia-antigo-testamento), [Bíblia: Novo Testamento](#livro-bíblia-novo-testamento), [Evangelhos apócrifos](#livro-evangelhos-apócrifos), [Kebra Nagast](#livro-kebra-nagast), [Ginza Rabba](#livro-ginza-rabba), [Alcorão](#livro-alcorão), [Hadiths](#livro-hadiths), [Sira](#livro-sira), [Nahj al-Balagha](#livro-nahj-al-balagha), [Kitáb-i-Aqdas](#livro-kitáb-i-aqdas), [Livro de Mórmon](#livro-livro-de-mórmon).
 
 <a id="livro-torá"></a>
 
@@ -22663,6 +22668,47 @@ Mateus, Marcos e Lucas se parecem tanto que são chamados **sinóticos**. A expl
 
 **Por onde começar.** Há boas biografias modernas para o leitor geral, como a de Karen Armstrong e a de Martin Lings, esta feita a partir das fontes tradicionais.
 
+<a id="livro-nahj-al-balagha"></a>
+
+### Nahj al-Balagha – c. 1000
+
+> **Em essência:** Governar com justiça exige mais coragem do que vencer uma guerra, e quem oprime o povo destrói a si mesmo.
+
+| Ficha | Dados |
+|---|---|
+| **Língua** | Árabe |
+| **Datação** | Compilado por volta do ano 1000, com textos atribuídos ao século VII |
+| **Autoria** | Atribuído a **Ali ibn Abi Talib**, primo e genro de Maomé; reunido por **al-Sharif al-Radi** |
+| **Estrutura** | Três partes: sermões, cartas e ditos breves |
+
+**Contexto.** O título significa "O Caminho da Eloquência". É uma das obras mais reverenciadas do islã xiita, depois do [Alcorão](#livro-alcorão) e ao lado dos [hadiths](#livro-hadiths). Muitos sunitas também a admiram como obra-prima da prosa árabe.
+
+**O que o livro diz**
+
+**Os sermões.** Ali fala da unidade de Deus, da criação, da fragilidade da vida e do juízo final. Critica a hipocrisia religiosa e, em um dos sermões mais discutidos, a disputa pela liderança depois da morte do Profeta.
+
+**A carta ao governador.** É o texto mais célebre: as instruções a **Malik al-Ashtar**, nomeado para governar o Egito. Trate os súditos com misericórdia, porque são de dois tipos: irmãos na fé ou iguais a você na criação. Ouça os pobres, vigie os funcionários e não quebre um acordo, nem com o inimigo.
+
+**Os ditos.** Centenas de frases sobre conhecimento, paciência, pobreza e caráter. O valor de cada pessoa está no que ela faz bem. A riqueza torna pátria a terra estranha, e a pobreza torna exílio a própria terra.
+
+**Passagens para conhecer**
+
+- **Sermão 1:** Deus e a criação.
+- **Sermão 3:** a queixa sobre a sucessão do Profeta.
+- **Carta 53:** justiça e governo.
+- **Dito 147:** o conhecimento guarda você; a riqueza é você quem precisa guardar.
+
+**Ideias centrais**
+
+- **Adl:** justiça, atributo de Deus e primeiro dever de quem governa.
+- **Imamato:** liderança espiritual e moral ligada à família do Profeta.
+
+**Influência.** Formou a ética política e a espiritualidade xiitas e é modelo de estilo na língua árabe. A Carta 53 é citada em debates modernos sobre os deveres do governante.
+
+**Interpretações e debates.** Historiadores discutem quanto remonta de fato a Ali e quanto recebeu forma literária depois. Para a maioria dos xiitas, preserva a voz do primeiro imã. A numeração dos ditos muda um pouco entre as edições.
+
+**Por onde começar.** Leia primeiro a Carta 53.
+
 <a id="livro-kitáb-i-aqdas"></a>
 
 ### Kitáb-i-Aqdas – 1873
@@ -22758,11 +22804,11 @@ Mateus, Marcos e Lucas se parecem tanto que são chamados **sinóticos**. A expl
 
 ## Capítulo 100: Os livros da Índia e do Irã
 
-> **Em síntese.** Vedas, Upanishads, Gita, épicos, Puranas, Yoga Sutras, Manu, Dhammapada, Livro Tibetano, cânones budistas e jainistas, Guru Granth Sahib e Avesta.
+> **Em síntese.** 16 fichas de consulta: a essência de cada livro, parte por parte.
 
 Cada livro aparece na mesma ordem: a essência em uma frase, a ficha, o contexto, o conteúdo parte por parte, as passagens que vale conhecer, as ideias centrais, a influência, as interpretações e um conselho de leitura. As passagens estão em paráfrase, e não em citação literal. Nenhum resumo substitui o texto.
 
-**Neste capítulo:** [Vedas](#livro-vedas), [Upanishads](#livro-upanishads), [Bhagavad Gita](#livro-bhagavad-gita), [Mahabharata e Ramayana](#livro-mahabharata-e-ramayana), [Puranas](#livro-puranas), [Leis de Manu](#livro-leis-de-manu), [Yoga Sutras](#livro-yoga-sutras), [Tripitaka](#livro-tripitaka), [Dhammapada](#livro-dhammapada), [Sutras Budistas](#livro-sutras-budistas), [Livro Tibetano dos Mortos](#livro-livro-tibetano-dos-mortos), [Ágamas Jainistas](#livro-ágamas-jainistas), [Guru Granth Sahib](#livro-guru-granth-sahib), [Avesta](#livro-avesta).
+**Neste capítulo:** [Vedas](#livro-vedas), [Upanishads](#livro-upanishads), [Bhagavad Gita](#livro-bhagavad-gita), [Brahma Sutras](#livro-brahma-sutras), [Mahabharata e Ramayana](#livro-mahabharata-e-ramayana), [Puranas](#livro-puranas), [Leis de Manu](#livro-leis-de-manu), [Tirukkural](#livro-tirukkural), [Yoga Sutras](#livro-yoga-sutras), [Tripitaka](#livro-tripitaka), [Dhammapada](#livro-dhammapada), [Sutras Budistas](#livro-sutras-budistas), [Livro Tibetano dos Mortos](#livro-livro-tibetano-dos-mortos), [Ágamas Jainistas](#livro-ágamas-jainistas), [Guru Granth Sahib](#livro-guru-granth-sahib), [Avesta](#livro-avesta).
 
 <a id="livro-vedas"></a>
 
@@ -22906,6 +22952,49 @@ Cada livro aparece na mesma ordem: a essência em uma frase, a ficha, o contexto
 
 **Por onde começar.** Leia de uma vez, em cerca de duas horas, e depois um capítulo por semana. Saber a história do [Mahabharata](#livro-mahabharata-e-ramayana) antes ajuda muito.
 
+<a id="livro-brahma-sutras"></a>
+
+### Brahma Sutras – c. séculos II a.C. a V d.C.
+
+> **Em essência:** As Upanishads dizem muitas coisas; este livro tenta mostrar que todas falam de uma só realidade.
+
+| Ficha | Dados |
+|---|---|
+| **Língua** | Sânscrito |
+| **Datação** | Datação debatida, entre c. século II a.C. e o século V d.C. |
+| **Autoria** | Atribuído a **Badarayana**, que a tradição identifica com Vyasa |
+| **Estrutura** | Cerca de 550 aforismos em quatro capítulos |
+
+**Contexto.** É o terceiro pilar do **Vedanta**, com as [Upanishads](#livro-upanishads) e a [Bhagavad Gita](#livro-bhagavad-gita). Chama-se também *Vedanta Sutra*. As frases são tão breves que não se entendem sem comentário.
+
+**O que o livro diz**
+
+**Primeiro capítulo: harmonia.** Começa com um convite: agora, portanto, a investigação sobre Brahman. Define-o como aquilo de que o mundo nasce, em que se mantém e a que retorna. Depois percorre passagens difíceis das Upanishads para mostrar que é dele que falam.
+
+**Segundo capítulo: ausência de contradição.** Responde às escolas rivais, como o Samkhya e correntes budistas e jainistas. Trata também do sofrimento: Deus não é parcial nem cruel, porque as desigualdades seguem o karma de cada um.
+
+**Terceiro capítulo: o caminho.** Fala da alma nos sonhos e no sono, da passagem entre vidas, da meditação e do conhecimento que liberta.
+
+**Quarto capítulo: o fruto.** Descreve a morte de quem conhece Brahman e termina repetindo que dali não há retorno.
+
+**Passagens para conhecer**
+
+- **1.1.1 e 1.1.2:** o convite e a definição de Brahman.
+- **2.1.34:** Deus não é parcial nem cruel.
+- **4.4.22:** não há retorno.
+
+**Ideias centrais**
+
+- **Brahman:** a realidade última.
+- **Prasthanatrayi:** as três fontes do Vedanta.
+- **Moksha:** libertação.
+
+**Influência.** Fundar uma escola de Vedanta passou a exigir um comentário a este texto. **Shankara**, **Ramanuja** e **Madhva** escreveram os mais influentes.
+
+**Interpretações e debates.** Os três leram os mesmos aforismos e chegaram a conclusões opostas: não dualidade, não dualidade qualificada e dualidade. A divisão e a contagem dos aforismos variam entre os comentadores.
+
+**Por onde começar.** Leia os quatro primeiros aforismos com o comentário de Shankara e, em seguida, com o de Ramanuja.
+
 <a id="livro-mahabharata-e-ramayana"></a>
 
 ### Mahabharata e Ramayana – c. séculos V a.C. a IV d.C.
@@ -23041,6 +23130,46 @@ Cada livro aparece na mesma ordem: a essência em uma frase, a ficha, o contexto
 **Interpretações e debates.** **B. R. Ambedkar**, líder dos dalits e principal redator da Constituição da Índia, participou da queima pública de um exemplar em 1927. Muitos hindus o consideram superado.
 
 **Por onde começar.** Leia o capítulo 6 e o 12, e em seguida Ambedkar.
+
+<a id="livro-tirukkural"></a>
+
+### Tirukkural – c. séculos I a.C. a V d.C.
+
+> **Em essência:** Uma vida boa se apoia em três pilares: agir com retidão, prosperar com honestidade e amar.
+
+| Ficha | Dados |
+|---|---|
+| **Língua** | Tâmil clássico |
+| **Datação** | Debatida; em geral situada entre os séculos I a.C. e V d.C. |
+| **Autoria** | **Tiruvalluvar** |
+| **Estrutura** | 1.330 dísticos em 133 capítulos, divididos em três livros |
+
+**Contexto.** É a obra mais célebre da literatura tâmil, do sul da Índia. Mostra que a sabedoria indiana não se expressou só em sânscrito.
+
+**O que o livro diz**
+
+**Virtude (*aram*).** Vida em família, hospitalidade, gratidão, fala doce, domínio da raiva, não violência, recusa da carne. Quem vive bem em casa não precisa invejar o asceta.
+
+**Riqueza e governo (*porul*).** Um manual realista sobre reis, ministros, amizade, estudo, agricultura e prudência. O que sustenta o cetro é a justiça.
+
+**Amor (*inbam*).** Poemas breves sobre o encontro, a saudade, o ciúme e a reconciliação, tratados com a mesma dignidade da ética e da política.
+
+**Passagens para conhecer**
+
+- **Capítulo 10:** a doçura nas palavras.
+- **Capítulo 32:** não fazer mal a ninguém, nem a quem nos fez mal.
+- **Capítulo 40:** o estudo, riqueza que não se perde.
+
+**Ideias centrais**
+
+- **Ética para todos:** não nomeia um deus particular, e por isso muitos se reconhecem nele.
+- **Equilíbrio:** dever, vida material e afeto, sem desprezar nenhum.
+
+**Influência.** É chamado de "Veda tâmil" e está entre as obras mais traduzidas da Índia. Seus versos são ensinados nas escolas de Tamil Nadu.
+
+**Interpretações e debates.** Hindus, jainistas e também cristãos reivindicaram o autor. Vários estudiosos veem afinidade com a ética jainista. O livro do amor já incomodou tradutores, que o deixaram de fora.
+
+**Por onde começar.** Leia os capítulos sobre hospitalidade, amizade e fala. Cada dístico tem sete palavras no original.
 
 <a id="livro-yoga-sutras"></a>
 
@@ -23428,11 +23557,11 @@ Cada livro aparece na mesma ordem: a essência em uma frase, a ficha, o contexto
 
 ## Capítulo 101: Os livros da China e do Japão
 
-> **Em síntese.** Analectos, Mêncio, Cinco Clássicos, Tao Te Ching, Zhuangzi, I Ching, Kojiki e Nihon Shoki.
+> **Em síntese.** 9 fichas de consulta: a essência de cada livro, parte por parte.
 
 Cada livro aparece na mesma ordem: a essência em uma frase, a ficha, o contexto, o conteúdo parte por parte, as passagens que vale conhecer, as ideias centrais, a influência, as interpretações e um conselho de leitura. As passagens estão em paráfrase, e não em citação literal. Nenhum resumo substitui o texto.
 
-**Neste capítulo:** [Analectos](#livro-analectos), [Mêncio](#livro-mêncio), [Cinco Clássicos Confucionistas](#livro-cinco-clássicos-confucionistas), [Tao Te Ching](#livro-tao-te-ching), [Zhuangzi](#livro-zhuangzi), [I Ching](#livro-i-ching), [Kojiki](#livro-kojiki), [Nihon Shoki](#livro-nihon-shoki).
+**Neste capítulo:** [Analectos](#livro-analectos), [Mêncio](#livro-mêncio), [Cinco Clássicos Confucionistas](#livro-cinco-clássicos-confucionistas), [Tao Te Ching](#livro-tao-te-ching), [Zhuangzi](#livro-zhuangzi), [I Ching](#livro-i-ching), [Sutra da Plataforma](#livro-sutra-da-plataforma), [Kojiki](#livro-kojiki), [Nihon Shoki](#livro-nihon-shoki).
 
 <a id="livro-analectos"></a>
 
@@ -23721,6 +23850,46 @@ Cada livro aparece na mesma ordem: a essência em uma frase, a ficha, o contexto
 
 **Por onde começar.** Leia primeiro o hexagrama 1 e o 2 com as Asas. A tradução de Richard Wilhelm é a mais difundida e segue a leitura filosófica; estudos recentes reconstroem o sentido oracular original.
 
+<a id="livro-sutra-da-plataforma"></a>
+
+### Sutra da Plataforma – c. século VIII
+
+> **Em essência:** A natureza desperta já está inteira em você; não há poeira para limpar nem espelho para polir.
+
+| Ficha | Dados |
+|---|---|
+| **Língua** | Chinês |
+| **Datação** | Século VIII, com ampliações posteriores |
+| **Autoria** | Atribuído a **Huineng** (638–713), o Sexto Patriarca do budismo Chan |
+| **Estrutura** | Sermão, relato da própria vida e diálogos com discípulos |
+
+**Contexto.** É célebre por ser um texto chinês que recebeu o título de sutra, reservado em princípio aos discursos do Buda. Marca o amadurecimento do **Chan**, conhecido no Japão como **Zen**.
+
+**O que o livro diz**
+
+**O concurso de poemas.** O quinto patriarca, **Hongren**, pede um verso que mostre compreensão. O monge mais instruído, **Shenxiu**, escreve que o corpo é a árvore do despertar e a mente é um espelho que se deve limpar sem parar. Huineng, lenhador analfabeto que trabalhava no mosteiro pilando arroz, dita outro: não há árvore nem espelho; onde pousaria a poeira? Recebe em segredo o manto da sucessão e foge para o sul.
+
+**Despertar súbito.** Meditação e sabedoria são uma coisa só, como a lâmpada e a luz. Ficar sentado, imóvel, tentando não pensar, não basta a quem não vê a própria natureza.
+
+**Obras sem mérito.** Um governador pergunta quanto mérito o imperador **Wu** ganhou construindo templos. Nenhum, responde Huineng: o mérito está na mente, e não na obra externa.
+
+**Passagens para conhecer**
+
+- **Seções 6 a 8:** os poemas do espelho.
+- **Seção 13:** a lâmpada e a luz, imagem retomada na seção 15.
+- **Seção 34:** os templos e o verdadeiro mérito.
+
+**Ideias centrais**
+
+- **Despertar súbito:** ver a própria natureza de uma vez.
+- **Não pensamento:** pensar sem se prender ao que se pensa.
+
+**Influência.** É texto fundador do Chan na China e muito influente no Zen do Japão, da Coreia e do Vietnã.
+
+**Interpretações e debates.** Os manuscritos achados em **Dunhuang** mostram uma versão mais curta e antiga; nela, o poema de Huineng tem outra redação. Muitos historiadores veem no livro a defesa da escola do Sul contra a do Norte, e não o registro exato de um sermão. A numeração das seções segue a versão de Dunhuang.
+
+**Por onde começar.** Leia o relato da vida de Huineng, que ocupa as primeiras seções e se lê como um conto.
+
 <a id="livro-kojiki"></a>
 
 ### Kojiki – 712
@@ -23819,7 +23988,7 @@ Cada livro aparece na mesma ordem: a essência em uma frase, a ficha, o contexto
 
 ## Capítulo 102: Os livros do espiritismo
 
-> **Em síntese.** As cinco obras básicas de Allan Kardec.
+> **Em síntese.** 5 fichas de consulta: a essência de cada livro, parte por parte.
 >
 > **Ligações:** [Capítulo 74: O espiritismo – 1857](#cap-74).
 
@@ -24053,11 +24222,11 @@ Cada livro aparece na mesma ordem: a essência em uma frase, a ficha, o contexto
 
 ## Capítulo 103: Livros da Antiguidade, das Américas e da tradição oral
 
-> **Em síntese.** Textos das Pirâmides, Enuma Elish, Atrahasis, Gilgámesh, Livro dos Mortos, Baal, Teogonia, estoicos, Eddas, livros maias e andinos, Ifá e Kumulipo.
+> **Em síntese.** 15 fichas de consulta: a essência de cada livro, parte por parte.
 
 Cada livro aparece na mesma ordem: a essência em uma frase, a ficha, o contexto, o conteúdo parte por parte, as passagens que vale conhecer, as ideias centrais, a influência, as interpretações e um conselho de leitura. As passagens estão em paráfrase, e não em citação literal. Nenhum resumo substitui o texto.
 
-**Neste capítulo:** [Textos das Pirâmides](#livro-textos-das-pirâmides), [Enuma Elish](#livro-enuma-elish), [Atrahasis](#livro-atrahasis), [Epopeia de Gilgámesh](#livro-epopeia-de-gilgámesh), [Livro dos Mortos egípcio](#livro-livro-dos-mortos-egípcio), [Ciclo de Baal](#livro-ciclo-de-baal), [Teogonia](#livro-teogonia), [Meditações e Manual de Epicteto](#livro-meditações-e-manual-de-epicteto), [Eddas](#livro-eddas), [Popol Vuh](#livro-popol-vuh), [Manuscrito de Huarochirí](#livro-manuscrito-de-huarochirí), [Livros de Chilam Balam](#livro-livros-de-chilam-balam), [Corpus de Ifá](#livro-corpus-de-ifá), [Kumulipo](#livro-kumulipo).
+**Neste capítulo:** [Textos das Pirâmides](#livro-textos-das-pirâmides), [Enuma Elish](#livro-enuma-elish), [Atrahasis](#livro-atrahasis), [Epopeia de Gilgámesh](#livro-epopeia-de-gilgámesh), [Livro dos Mortos egípcio](#livro-livro-dos-mortos-egípcio), [Ciclo de Baal](#livro-ciclo-de-baal), [Teogonia](#livro-teogonia), [Meditações e Manual de Epicteto](#livro-meditações-e-manual-de-epicteto), [Eddas](#livro-eddas), [Popol Vuh](#livro-popol-vuh), [Manuscrito de Huarochirí](#livro-manuscrito-de-huarochirí), [Livros de Chilam Balam](#livro-livros-de-chilam-balam), [Corpus de Ifá](#livro-corpus-de-ifá), [Orikis e hinários: a palavra cantada](#livro-orikis-e-hinários-a-palavra-cantada), [Kumulipo](#livro-kumulipo).
 
 <a id="livro-textos-das-pirâmides"></a>
 
@@ -24645,6 +24814,43 @@ Cada livro aparece na mesma ordem: a essência em uma frase, a ficha, o contexto
 
 **Por onde começar.** Os livros de Wande Abimbola trazem versos em iorubá e inglês; *Mitologia dos Orixás*, de Reginaldo Prandi, oferece muitos mitos em português. As versões variam conforme a linhagem.
 
+<a id="livro-orikis-e-hinários-a-palavra-cantada"></a>
+
+### Orikis e hinários: a palavra cantada – tradição oral e século XX
+
+> **Em essência:** Onde a escrita não é o centro, o sagrado vive na voz que louva, lembra e reúne a comunidade.
+
+| Ficha | Dados |
+|---|---|
+| **Língua** | Iorubá (orikis) e português (hinários) |
+| **Datação** | Orikis: tradição oral antiga; hinários do Santo Daime: a partir da década de 1930 |
+| **Autoria** | Orikis: poetas e comunidades iorubás; hinários: **Raimundo Irineu Serra**, o Mestre Irineu, e outros |
+| **Estrutura** | Poemas de louvação e coleções de hinos cantados em ritual |
+
+**Contexto.** Duas tradições distantes no tempo mostram que o texto sagrado pode existir fora do livro. Uma nasceu na África Ocidental e veio com a diáspora. A outra nasceu no Acre (capítulo [95](#cap-95)).
+
+**O que o livro diz**
+
+**Os orikis.** São saudações que descrevem o caráter, os feitos e a força de um orixá, de um ancestral, de uma cidade ou de uma família. Não contam uma história em ordem: acumulam imagens. A palavra costuma ser explicada por *orí*, cabeça, e *kì*, saudar. Um verso conhecido diz que Exu faz o erro virar acerto e o acerto virar erro. Recitar o oriki é chamar a presença de quem é nomeado.
+
+**Os hinários.** No Santo Daime, os hinos são *recebidos*, e não compostos: a pessoa os ouve como dom espiritual. *O Cruzeiro*, de Mestre Irineu, reúne cerca de 130 hinos, número que varia conforme a contagem. Fala da Virgem da Conceição, de Jesus, da floresta, do Sol e da Lua, e conduz o bailado. O primeiro hino é conhecido como *Lua Branca*.
+
+**Passagens para conhecer**
+
+- **Orikis de Exu, Ogum e Oxum:** em coletâneas de **Pierre Verger** e **Antonio Risério**.
+- ***O Cruzeiro*:** os primeiros hinos, que contam o começo da doutrina.
+
+**Ideias centrais**
+
+- **Palavra eficaz:** nomear não só descreve, torna presente.
+- **Memória viva:** o texto se completa quando é cantado em comunidade.
+
+**Influência.** Os orikis alimentam a liturgia dos orixás e a literatura iorubá. Os hinários funcionam como escritura viva do Santo Daime.
+
+**Interpretações e debates.** Pesquisadores lembram que chamar de escritura só o que está escrito apaga a filosofia e a poesia das tradições orais. Tradução e transcrição perdem música, tom e gesto.
+
+**Por onde começar.** Ouça antes de ler: uma cantiga de orixá com tradução ou um hinário cantado.
+
 <a id="livro-kumulipo"></a>
 
 ### Kumulipo – c. 1700
@@ -24798,7 +25004,7 @@ A coincidência é notável. Ela mostra parentesco de experiência humana. Não 
 
 > **Em síntese.** O 25 de dezembro, os três reis, as três estrelas e os paralelos entre mitos: o que as fontes confirmam e o que não confirmam.
 >
-> **Ligações:** [Capítulo 29: O surgimento do cristianismo – c. 30 d.C.](#cap-29); [Capítulo 23: A religião de Roma e os cultos de mistério – 753 a.C.](#cap-23).
+> **Ligações:** [Capítulo 29: O surgimento do cristianismo – c. 30 d.C.](#cap-29); [Capítulo 23: A religião de Roma e os cultos de mistério – 753 a.C.](#cap-23)
 
 ### A pergunta
 
@@ -24865,7 +25071,7 @@ O que há de verdadeiro: a linha do cinturão aponta aproximadamente para Sirius
 | Átis ressuscitou após três dias | Sua festa era em março; indícios de retorno à vida são tardios e discutidos | **Debatido** |
 | O Natal coincide com o ciclo do Sol | A proximidade do solstício é real; o papel exato na escolha é discutido | **Plausível** |
 
-Críticas ao filme vieram de autores religiosos e também de céticos. A revista *Skeptic*, que não defende o cristianismo, publicou uma análise segundo a qual quase nada das semelhanças atribuídas a Hórus, Mitra e Krishna procede ([Skeptic, 2009](https://www.skeptic.com/eskeptic/09-02-25/)). Grande parte das afirmações remonta a escritores dos séculos XVIII e XIX, como Gerald Massey, que trabalhavam sem os textos hoje disponíveis.
+Críticas ao filme vieram de autores religiosos e também de céticos. A revista *Skeptic*, que não defende o cristianismo, publicou uma análise segundo a qual quase nada das semelhanças atribuídas a Hórus, Mitra e Krishna procede ([Skeptic, 2009](https://archive.skeptic.com/archive/eskeptic/09-02-25/)). Grande parte das afirmações remonta a escritores dos séculos XVIII e XIX, como Gerald Massey, que trabalhavam sem os textos hoje disponíveis.
 
 ### O que realmente se repete
 
@@ -25182,7 +25388,7 @@ Uma das grandes mahāvākyas é:
 
 — "tu és isso", em tradução aproximada.
 
-A frase expressa uma profunda relação entre self e realidade última.
+A frase expressa uma profunda relação entre o Si mesmo e a realidade última.
 
 ### Não dualidade
 
@@ -25521,7 +25727,7 @@ Se o universo é consciente:
 
 Esse problema é relacionado ao chamado:
 
-**decomposition problem**.
+**problema da decombinação**.
 
 ### Duas direções
 
@@ -25747,7 +25953,7 @@ Existe continuidade através de múltiplas vidas, em tradições que normalmente
 
 #### Renascimento
 
-Existe continuidade causal sem que seja necessário afirmar um self permanente, como em formulações budistas.
+Existe continuidade causal sem que seja necessário afirmar um eu permanente, como em formulações budistas.
 
 #### Ancestralidade
 
@@ -25841,7 +26047,7 @@ Isso não equivale a uma demonstração científica de um mecanismo de ressurrei
 
 Na reencarnação, a questão é como uma nova existência permanece relacionada à anterior.
 
-No renascimento budista, a continuidade pode ser entendida causalmente sem postular um self permanente.
+No renascimento budista, a continuidade pode ser entendida causalmente sem postular um eu permanente.
 
 Assim:
 
@@ -25923,7 +26129,7 @@ Por isso, é necessário distinguir:
 
 A comparação das tradições mostra que “alma” não possui uma definição universal.
 
-Algumas tradições defendem uma alma individual. Outras enfatizam ressurreição. Outras reencarnação. Outras renascimento sem self permanente. Outras ancestralidade.
+Algumas tradições defendem uma alma individual. Outras enfatizam ressurreição. Outras reencarnação. Outras renascimento sem eu permanente. Outras ancestralidade.
 
 A filosofia acrescenta materialismo, dualismo, funcionalismo e pampsiquismo.
 
@@ -25972,7 +26178,7 @@ Em algumas tradições, essa segunda dimensão é chamada de:
 - Sombra
 - Princípio vital
 - Consciência
-- Self
+- Eu
 - Atman
 
 Esses termos não são equivalentes.
@@ -26146,7 +26352,7 @@ Uma ideia central em muitas tradições é:
 
 **ātman**
 
-como princípio relacionado ao self.
+como princípio relacionado ao Si mesmo.
 
 ### Samsara
 
@@ -26204,9 +26410,9 @@ Em vez de partir da existência de uma alma eterna, uma doutrina central é:
 
 ou
 
-**não-self.**
+**não eu.**
 
-### Não-self
+### Não eu
 
 A ideia não significa simplesmente:
 
@@ -26218,7 +26424,7 @@ Ela questiona a existência de um eu permanente, independente e imutável.
 
 Isso cria um dos problemas filosóficos mais fascinantes:
 
-**como pode existir renascimento se não existe um self permanente?**
+**como pode existir renascimento se não existe um eu permanente?**
 
 As diferentes tradições budistas oferecem explicações complexas.
 
@@ -26594,7 +26800,7 @@ A pessoa continua através da comunidade, memória e relação com os vivos.
 
 ### Nirvana
 
-O budismo questiona a própria ideia de um self permanente.
+O budismo questiona a própria ideia de um eu permanente.
 
 Por isso, sua resposta não cabe simplesmente nos modelos anteriores.
 
@@ -26606,8 +26812,8 @@ Podemos resumir alguns modelos:
 |---|---|
 | Egito Antigo | Componentes distintos da pessoa |
 | Grécia platônica | Alma |
-| Hinduísmo | Self/princípio associado ao ātman, conforme a escola |
-| Budismo | Continuidade causal sem self permanente |
+| Hinduísmo | Si mesmo ou princípio associado ao ātman, conforme a escola |
+| Budismo | Continuidade causal sem eu permanente |
 | Judaísmo | Concepções históricas variadas; ressurreição em tradições posteriores |
 | Cristianismo | Pessoa ressuscitada e transformada |
 | Islamismo | Pessoa ressuscitada e julgada |
@@ -26982,7 +27188,7 @@ A morte destrói o corpo físico, mas a tradição não considera necessariament
 
 #### Atman
 
-Em muitas escolas hindus, **Atman** é associado ao self ou princípio mais profundo do indivíduo.
+Em muitas escolas hindus, **Atman** é associado ao Si mesmo, ou princípio mais profundo do indivíduo.
 
 Entretanto, a interpretação de Atman varia entre escolas.
 
@@ -27018,7 +27224,7 @@ As escolas Vedanta oferecem interpretações diferentes da relação entre Atman
 
 #### Advaita Vedanta
 
-Na interpretação não dualista associada ao Advaita, a realidade última do self não é separada de Brahman.
+Na interpretação não dualista associada ao Advaita, a realidade última do Si mesmo não é separada de Brahman.
 
 A ignorância produz a percepção de separação.
 
@@ -27032,7 +27238,7 @@ Assim, mesmo dentro do hinduísmo, não existe uma única filosofia da morte.
 
 ### Budismo: uma das maiores diferenças conceituais
 
-O budismo apresenta uma dificuldade especial para a comparação porque rejeita a ideia de um **self permanente** em muitas de suas formulações centrais.
+O budismo apresenta uma dificuldade especial para a comparação porque rejeita a ideia de um **eu permanente** em muitas de suas formulações centrais.
 
 O conceito de **anatta/anatman** afirma que não existe um eu permanente e independente constituindo a pessoa.
 
@@ -27354,7 +27560,7 @@ O modelo relaciona acontecimentos da existência atual e futura ao progresso esp
 | Cristianismo | sim | alma, juízo e ressurreição | vida eterna, condenação etc. |
 | Islamismo | sim | barzakh, ressurreição e julgamento | Jannah/Jahannam |
 | Hinduísmo | sim | karma e renascimento | moksha |
-| Budismo | continuidade sem self permanente | causas, condições e karma | nirvana |
+| Budismo | continuidade sem eu permanente | causas, condições e karma | nirvana |
 | Jainismo | sim | jiva e karma | libertação |
 | Zoroastrismo | sim | julgamento e escatologia | renovação final |
 | Egito antigo | sim | componentes espirituais, ritual e julgamento | vida no além |
@@ -27586,7 +27792,7 @@ Mas existe uma diferença entre:
 
 > descrever o processo biológico da morte
 
-and
+e
 
 > determinar se existe alguma forma de experiência após a morte.
 
@@ -27729,7 +27935,7 @@ A morte integra o processo de samsara, condicionado por karma, até a libertaç�
 
 #### Budismo
 
-A continuidade ocorre sem necessidade de um self permanente, dentro de processos causais associados ao karma e renascimento.
+A continuidade ocorre sem necessidade de um eu permanente, dentro de processos causais associados ao karma e renascimento.
 
 #### Jainismo
 
@@ -29551,7 +29757,7 @@ Essa distinção é especialmente importante quando se tenta relacionar liberdad
 
 ### A consciência pode ser fundamental?
 
-Esta obra examina o pampsiquismo, cosmopsiquismo, monismo neutro e outras hipóteses segundo as quais a consciência — ou algum aspecto protoexperiencial — poderia ser fundamental na realidade.
+Esta enciclopédia examina o pampsiquismo, cosmopsiquismo, monismo neutro e outras hipóteses segundo as quais a consciência — ou algum aspecto protoexperiencial — poderia ser fundamental na realidade.
 
 Essa possibilidade é filosoficamente interessante.
 
@@ -30300,7 +30506,7 @@ Pode significar:
 - capacidade metafísica de iniciar uma cadeia causal;
 - indeterminação do futuro.
 
-Uma discussão precisa precisa especificar qual dessas definições está sendo usada.
+Uma discussão precisa especificar qual dessas definições está sendo usada.
 
 ### A questão talvez não seja “sou livre ou não?”
 
@@ -31624,7 +31830,7 @@ Daí nasce também o **problema das outras mentes**. Só tenho acesso direto à 
 
 ### Problemas fáceis e problema difícil
 
-Em 1995, **David Chalmers** separou dois tipos de pergunta ([Internet Encyclopedia of Philosophy](https://iep.utm.edu//hard-con/?no_redirect=true)).
+Em 1995, **David Chalmers** separou dois tipos de pergunta ([Internet Encyclopedia of Philosophy](https://iep.utm.edu/hard-problem-of-conciousness/)).
 
 **Os fáceis** são fáceis só em comparação. Como o cérebro distingue estímulos, presta atenção, controla movimentos, relata o que percebe? São funções, e a ciência sabe por onde começar.
 
@@ -31735,7 +31941,7 @@ Programas de computador conversam hoje com fluência. Isso reacende uma questão
 | Dualismo | Só se recebesse uma mente |
 | Pampsiquismo | A pergunta muda: as partes formariam *um* sujeito? |
 
-Uma equipe internacional propôs avaliar sistemas por **indicadores** derivados das teorias científicas, em vez de confiar no que a máquina diz de si ([Butlin e outros](https://escholarship.org/uc/item/9wp8t1n8)). O cuidado se justifica: um programa treinado com textos humanos falará de sentimentos, tenha-os ou não.
+Uma equipe internacional propôs avaliar sistemas por **indicadores** derivados das teorias científicas, em vez de confiar no que a máquina diz de si ([Butlin e outros](https://arxiv.org/abs/2308.08708)). O cuidado se justifica: um programa treinado com textos humanos falará de sentimentos, tenha-os ou não.
 
 **E as religiões?** A lenda judaica do **golem**, feito de barro e animado por palavras sagradas, já imaginava o ser fabricado, forte e mudo. Tradições abraâmicas tendem a dizer que a alma é dada por Deus. No xintoísmo, objetos podem ter presença espiritual, e no Japão já houve cerimônias budistas para cães-robôs. Um budista poderia lembrar que procurar um "eu" na máquina repete o erro de procurá-lo em nós.
 
@@ -31932,7 +32138,7 @@ Se a leitura deste capítulo mexe com um luto recente ou com pensamentos de mort
 
 ### O nome
 
-As duas grafias, **pampsiquismo** e **panpsiquismo**, designam a mesma ideia. Vêm do grego *pan*, tudo, e *psychḗ*, alma ou mente. O termo foi criado por **Francesco Patrizi**, no século XVI. Este livro usa a forma com *m*, que segue a regra do português antes de *p*.
+As duas grafias, **pampsiquismo** e **panpsiquismo**, designam a mesma ideia. Vêm do grego *pan*, tudo, e *psychḗ*, alma ou mente. O termo foi criado por **Francesco Patrizi**, no século XVI. Esta enciclopédia usa a forma com *m*, que segue a regra do português antes de *p*.
 
 A definição corrente é: a mentalidade é fundamental e está em toda parte no mundo natural ([Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/panpsychism/)).
 
@@ -32092,7 +32298,7 @@ Se for verdadeiro, somos menos estranhos no mundo do que pensávamos. Se for fal
 
 ### Aviso antes de começar
 
-Este é o assunto deste livro em que mais circula informação falsa. Livros, filmes e vídeos dizem que "a física quântica provou" que a mente cria a realidade, que tudo é uma só consciência ou que pensar positivo atrai dinheiro. **A física quântica não provou nada disso.**
+Este é o assunto desta enciclopédia em que mais circula informação falsa. Livros, filmes e vídeos dizem que "a física quântica provou" que a mente cria a realidade, que tudo é uma só consciência ou que pensar positivo atrai dinheiro. **A física quântica não provou nada disso.**
 
 Existe, porém, uma discussão séria, conduzida por físicos e filósofos, sobre a relação entre consciência e matéria. Ela merece ser contada por inteiro, com o que está estabelecido, o que é hipótese e o que falhou. O capítulo separa os três.
 
@@ -32176,7 +32382,7 @@ Muitas citações espalhadas na internet são inventadas ou mutiladas. O que se 
 - **Erwin Schrödinger** leu os Upanishads a vida toda e levou a sério o Advaita Vedanta: as mentes separadas seriam aspectos de uma só. O estudo de seus livros e cadernos mostra que isso lhe deu consolo religioso e também peso filosófico ([Latten, 2025](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12319367/)). Há um panorama em português no arXiv ([*Consciência e mecânica quântica: uma abordagem filosófica*](https://arxiv.org/pdf/2201.09663)).
 - **Wolfgang Pauli** trabalhou por anos com o psicólogo **Carl Jung** na ideia de uma realidade de fundo que não seria nem mental nem material, da qual mente e matéria seriam dois aspectos.
 - **David Bohm** falou de uma **ordem implicada**, um todo dobrado do qual o mundo visível se desdobra, e atribuiu à mente e à matéria uma raiz comum. Conversou longamente com o pensador indiano **Krishnamurti**.
-- **John Wheeler** propôs o lema *it from bit*: cada coisa física deveria sua existência, no fundo, a respostas de sim ou não obtidas por perguntas feitas à natureza ([Plus Magazine, Cambridge](https://plus.maths.org/it-bit)). Falava de um "universo participativo". Para ele, porém, o que conta é o *registro*, e não uma mente. A proposta foi criticada no próprio campo ([Jaeger](https://hdl.handle.net/2144/51498)).
+- **John Wheeler** propôs o lema *it from bit*: cada coisa física deveria sua existência, no fundo, a respostas de sim ou não obtidas por perguntas feitas à natureza ([Plus Magazine, Cambridge](https://plus.maths.org/it-bit)). Falava de um "universo participativo". Para ele, porém, o que conta é o *registro*, e não uma mente. A proposta foi criticada no próprio campo, entre outros por Gregg Jaeger.
 - **Albert Einstein** discordava de quase tudo isso. Queria uma realidade que existisse por si, com ou sem alguém olhando.
 
 A lista mostra que físicos de primeira linha levaram a pergunta a sério. Não mostra que a resposta deles esteja certa. Um físico que fala de filosofia continua precisando de argumentos.
@@ -32230,7 +32436,7 @@ O filósofo **William Seager** usou essa analogia ao propor a **infusão combina
 
 - **D'Ariano e Faggin.** O físico **Giacomo Mauro D'Ariano**, da Universidade de Pavia, e **Federico Faggin**, um dos criadores do primeiro microprocessador comercial, propuseram um pampsiquismo baseado em informação quântica. A ordem é invertida: a física clássica repousa na quântica, a quântica na informação quântica, e esta na consciência. Um estado quântico puro não pode ser copiado nem lido por inteiro de fora. Isso, dizem eles, é o que se espera de uma experiência: é privada. O resultado imprevisível de uma medição corresponderia ao livre-arbítrio ([D'Ariano e Faggin, arXiv](https://arxiv.org/abs/2012.06580); [capítulo publicado pela Springer em 2022](https://link.springer.com/chapter/10.1007/978-3-030-85480-5_5)). Os autores afirmam resolver o problema da combinação. A semelhança entre "não pode ser copiado" e "é sentido por alguém" é sugestiva, mas é preciso argumento para passar de uma à outra.
 - **Gambini e Pullin.** Os físicos **Rodolfo Gambini**, do Uruguai, e **Jorge Pullin**, argentino que trabalha nos Estados Unidos, defendem um **panprotopsiquismo quântico**. Para eles, o problema da combinação nasce de se pensar com a física clássica, em que o todo é fixado pelas partes; com estados emaranhados e uma visão do mundo feita de acontecimentos, ele perderia força ([arXiv, 2024](https://arxiv.org/pdf/2402.03393); [arXiv, 2025](https://arxiv.org/html/2505.11530)).
-- **Shan Gao**, físico e filósofo chinês, já defendia no início dos anos 2000 uma base quântica para o pampsiquismo ([Gao](https://web-archive.southampton.ac.uk/cogprints.org/3489/1/qcp.pdf)).
+- **Shan Gao**, físico e filósofo chinês, já defendia no início dos anos 2000 uma base quântica para o pampsiquismo.
 - **Henry Stapp**, físico de Berkeley, aproximou a mecânica quântica da filosofia de Whitehead: cada acontecimento quântico teria um lado físico e um lado de experiência.
 
 **Chalmers e McQueen: a consciência como causa do colapso.** Em 2021, **David Chalmers** e **Kelvin McQueen** retomaram a tese de Wigner de forma precisa. Usaram a medida de integração da IIT para dizer *quando* haveria colapso, de modo que certas versões pudessem ser testadas, por exemplo com computadores quânticos. Eles não afirmam que a teoria seja verdadeira: apresentam-na como programa de pesquisa que vale explorar ([Chalmers e McQueen](https://arxiv.org/abs/2105.02314)). Não é exatamente pampsiquismo, embora combine com ele.
@@ -32596,7 +32802,7 @@ Alguém pode crer porque foi criado assim, porque um encontro mudou sua vida, po
 
 ### O direito de conhecer
 
-O autor desta obra sustenta uma posição, apresentada aqui como posição e não como fato: **toda criança deveria saber que existem muitas religiões, e que existe também a opção de não ter nenhuma.** Isso não impede os pais de transmitir sua fé. Impede apenas que ela seja apresentada como a única que já houve.
+O autor desta enciclopédia sustenta uma posição, apresentada aqui como posição e não como fato: **toda criança deveria saber que existem muitas religiões, e que existe também a opção de não ter nenhuma.** Isso não impede os pais de transmitir sua fé. Impede apenas que ela seja apresentada como a única que já houve.
 
 - A **Convenção sobre os Direitos da Criança** (1989), no artigo 14, reconhece à criança a liberdade de pensamento, consciência e religião, e aos pais o direito e o dever de orientá-la conforme sua capacidade em evolução.
 - No Brasil, a Constituição prevê ensino religioso de matrícula facultativa nas escolas públicas de ensino fundamental. A Base Nacional Comum Curricular o descreve com enfoque plural. Em 2017, o Supremo Tribunal Federal admitiu também o modelo confessional, em julgamento apertado. O debate segue aberto.
@@ -32631,6 +32837,7 @@ Entre 2010 e 2020, segundo o Pew Research Center ([2025](https://www.pewresearch
 | Muçulmanos | 25,6% | Subiu 1,8 ponto |
 | Sem religião | 24,2% | Subiu quase 1 ponto |
 | Hindus | 14,9% | Estável |
+| Budistas | 4,1% | Caiu 0,8 ponto |
 | Judeus | 0,2% | Estável |
 | Outras religiões | 2,2% | Estável |
 
@@ -32672,39 +32879,53 @@ A tendência não está escrita. Pode-se caminhar para mais muros ou para mais c
 
 <a id="cap-125"></a>
 
-## Capítulo 125: Muitas histórias, uma humanidade
+## Capítulo 125: Conclusão: muitas histórias, uma humanidade
 
-> **Em síntese.** A conclusão da obra.
+> **Em síntese.** O balanço da jornada, os limites de quem analisa sistemas complexos e o que resta quando as respostas terminam.
 >
 > **Ligações:** [Capítulo 1: Por que o ser humano busca o sagrado](#cap-1); [Capítulo 105: Jesus não esteve sozinho: profetas, Natal e o filme Zeitgeist – 354 e 2007](#cap-105); [Capítulo 123: Cremos no que nos foi apresentado](#cap-123).
 
 ### O caminho percorrido
 
-Este livro começou com medo, solidão e espanto. Passou por cavernas pintadas, zigurates, profetas do deserto, monges sob árvores, tambores, terreiros, mesquitas, laboratórios e até uma galáxia distante. Em cada lugar, alguém olhava para a mesma noite e contava uma história.
+Esta enciclopédia começou com o medo, a solidão e o espanto de quem enterrou os seus primeiros mortos, e termina diante do mistério da consciência. Ao longo de quatorze partes, passou por cavernas pintadas, zigurates, templos egípcios, profetas do deserto, sábios da Índia e da China, tambores africanos, terreiros brasileiros, aldeias indígenas, laboratórios de neurociência e até um mito nascido no cinema.
 
-### O que ficou demonstrado
+Em cada parada, o método foi o mesmo: separar o que a história documenta, o que a tradição conta, o que a filosofia interpreta e o que ainda não se sabe.
 
-1. **Ninguém esteve sozinho.** Profetas, mestres, deuses que morrem e retornam e crianças anunciadas aparecem em muitos povos. Jesus é uma dessas grandes figuras, central para bilhões de pessoas, e não a única.
-2. **Semelhança não é igualdade.** As tradições respondem a perguntas parecidas com respostas que às vezes se contradizem. Respeitar é também não apagar essas diferenças.
-3. **Toda fé tem história.** Textos foram escritos, escolhidos, traduzidos e discutidos. Reconhecer isso não obriga ninguém a deixar de crer.
-4. **A maior parte da crença é recebida.** Quem crê, crê em geral no que lhe foi apresentado, no que conheceu ou no que o encontrou em um momento da vida.
-5. **Há coisas que não sabemos.** Se existe um Deus, se a consciência continua, por que há algo em vez de nada. Esta obra não resolve essas questões.
+### Cinco conclusões que ficam de pé
 
-### Uma tese, assumida como tese
+1. **Ninguém esteve sozinho.** Profetas, mestres, deuses que morrem e retornam, dilúvios e regras de ouro aparecem em muitos povos, inclusive em alguns que nunca se encontraram. Jesus é uma dessas grandes figuras, central para bilhões de pessoas, e não a única. Reconhecer isso não diminui nenhuma fé: mostra que cada tradição participa de uma conversa muito maior.
+2. **Semelhança não é igualdade.** Os problemas humanos se repetem; as respostas divergem e às vezes se contradizem. Fundir tudo em uma única doutrina apaga o que cada cultura construiu de mais próprio.
+3. **Toda tradição tem história.** Textos sagrados foram compostos, escolhidos, traduzidos e debatidos por pessoas, em épocas concretas. Conhecer essa história não obriga ninguém a abandonar sua crença, mas ajuda a impedir que ela seja usada contra os outros.
+4. **A maior parte da fé é herdada.** Quase todos nós cremos, ou deixamos de crer, a partir do lugar em que nascemos e do que nos foi apresentado primeiro. Saber disso troca a arrogância por humildade.
+5. **O essencial permanece aberto.** Se existe um Deus, se a consciência continua depois da morte, por que há algo em vez de nada: nenhuma página desta enciclopédia encerra essas questões.
 
-O autor propõe que a diversidade religiosa seja tratada como **patrimônio da humanidade inteira**. O dilúvio de Gilgámesh, o Sermão da Montanha, os versos de Ifá, o Popol Vuh e o Sutra do Coração são herança de todos, inclusive de quem não crê neles.
+### Sistemas que controlamos e mistérios que apenas habitamos
 
-Daí nasce um dever: **apresentar aos que chegam que existem muitas histórias**. Não para que desconfiem da fé dos pais, e sim para que, se ficarem, fiquem sabendo; se partirem, partam em paz; e se encontrarem alguém diferente, reconheçam uma pessoa e não uma ameaça.
+Foram cerca de quinze meses de leitura, pesquisa e organização até este ponto. Quem reuniu o material vem da **Engenharia de Computação**, uma área dedicada a entender como sistemas complexos funcionam: desmontar problemas em partes, prever comportamentos, eliminar ambiguidades e manter cada variável sob controle.
 
-Muitos religiosos discordarão de parte disso, porque creem que sua tradição não é uma entre outras, mas a verdade. Essa convicção também merece respeito, e este livro não pretende refutá-la. Pede apenas que conviva com o conhecimento das demais.
+Estudar as religiões e a filosofia da mente exige aceitar o limite oposto. Aqui não há código-fonte para inspecionar nem versão final que elimine a incerteza. Diante da origem do universo, da natureza da consciência e do que acontece quando o cérebro para, nenhum ser humano está no controle.
+
+Talvez esteja justamente aí a liberdade mais honesta. Quando a razão reconhece onde termina o que pode ser provado, abre-se espaço para que cada pessoa acolha o sentido que lhe faz bem, que lhe traz paz e que a torna mais justa com quem está ao lado, sem precisar negar a ciência nem temer a dúvida.
+
+### Uma herança comum
+
+O autor sustenta uma tese simples, e a assume como tese: a diversidade espiritual e filosófica da humanidade é **patrimônio de todos**. A Epopeia de Gilgámesh, o Sermão da Montanha, os versos de Ifá, o Popol Vuh, o Tao Te Ching e o Sutra do Coração pertencem a qualquer pessoa que queira compreendê-los, creia ou não neles.
+
+Daí nasce uma responsabilidade com quem chega ao mundo: **apresentar às crianças e aos jovens que existem muitas histórias**. Não para que desconfiem da tradição dos pais, e sim para que, se ficarem, fiquem por escolha; se partirem, partam sem culpa; e, se encontrarem alguém diferente, vejam um semelhante, e não um inimigo.
+
+Muitos religiosos discordarão de parte disso, porque creem que sua tradição não é uma entre outras, mas a verdade. Essa convicção também merece respeito, e esta enciclopédia não pretende refutá-la. Pede apenas que conviva com o conhecimento das demais.
 
 ### A cada um, no seu tempo
 
-A espiritualidade chega de modos diferentes: por herança, por perda, por amor, por estudo, por acaso. A alguns não chega, e vivem vidas boas. Cada um segue a partir de quando e como ela vier.
+A busca por sentido chega por caminhos imprevisíveis: pela família, por uma perda, pelo amor, pelo espanto diante do céu, pelo estudo silencioso. A alguns não chega em forma religiosa, e eles vivem vidas íntegras e generosas. Cada um segue a partir de quando e como ela vier.
 
-Se este livro cumprir seu propósito, o leitor o fechará com a mesma fé ou com outra, com mais dúvidas ou com menos, e com uma certeza modesta: **a história de Deus, dos deuses e da falta deles é, do começo ao fim, uma história da humanidade.**
+### Palavras finais
 
-E quase tudo dela ainda nos falta conhecer.
+Se esta enciclopédia cumprir seu papel, você a fechará com a mesma fé ou com outra, talvez com mais perguntas do que respostas, e com uma certeza serena: **a história de Deus, dos deuses, da consciência e da dúvida é, do começo ao fim, a história da própria humanidade.**
+
+E o melhor dela ainda está por ser compreendido.
+
+*Fim do texto principal. As páginas seguintes são apêndices de consulta.*
 
 ---
 
@@ -32818,7 +33039,7 @@ Datas aproximadas quando precedidas de "c."
 - **Orí:** Cabeça; destino e identidade espiritual, na tradição iorubá.
 - **Orixá:** Divindade de origem iorubá.
 - **Panenteísmo:** O mundo está em Deus, que o ultrapassa.
-- **Pampsiquismo ou panpsiquismo:** Hipótese de que a mentalidade é fundamental e está em toda a natureza. Esta obra usa a primeira grafia.
+- **Pampsiquismo ou panpsiquismo:** Hipótese de que a mentalidade é fundamental e está em toda a natureza. Esta enciclopédia usa a primeira grafia.
 - **Panteísmo:** Deus e o mundo são idênticos.
 - **Qualia:** Aspectos qualitativos da experiência, como o vermelho que se vê.
 - **Samsara:** Ciclo de nascimentos e mortes.
@@ -32903,7 +33124,8 @@ Os números são de capítulos. Para cada termo aparecem, no máximo, os sete em
 - Babalaô: [53](#cap-53), [54](#cap-54), [57](#cap-57), [58](#cap-58), [67](#cap-67), [76](#cap-76), [103](#cap-103)
 - Batuque: [68](#cap-68), [72](#cap-72), [73](#cap-73)
 - Bodhisattva: [41](#cap-41), [100](#cap-100)
-- Brahman: [39](#cap-39), [106](#cap-106), [109](#cap-109), [110](#cap-110), [115](#cap-115), [120](#cap-120)
+- Brahma Sutras: [5](#cap-5), [39](#cap-39), [100](#cap-100)
+- Brahman: [39](#cap-39), [100](#cap-100), [106](#cap-106), [109](#cap-109), [110](#cap-110), [115](#cap-115), [120](#cap-120)
 - Buda: [40](#cap-40), [41](#cap-41), [97](#cap-97), [100](#cap-100), [101](#cap-101), [105](#cap-105), [111](#cap-111)
 - Budismo: [41](#cap-41), [45](#cap-45), [97](#cap-97), [100](#cap-100), [104](#cap-104), [110](#cap-110), [112](#cap-112)
 
@@ -32942,7 +33164,7 @@ Os números são de capítulos. Para cada termo aparecem, no máximo, os sete em
 - Espiritismo: [5](#cap-5), [74](#cap-74), [75](#cap-75), [102](#cap-102), [104](#cap-104), [110](#cap-110), [112](#cap-112)
 - Estoicismo: [22](#cap-22), [97](#cap-97), [103](#cap-103)
 - Èṣù e Exu: [57](#cap-57), [59](#cap-59), [60](#cap-60), [77](#cap-77), [78](#cap-78), [93](#cap-93), [114](#cap-114)
-- Evangelhos: [29](#cap-29), [99](#cap-99), [102](#cap-102)
+- Evangelhos: [5](#cap-5), [29](#cap-29), [99](#cap-99), [102](#cap-102)
 - Ewá: [91](#cap-91)
 
 **F**
@@ -32962,8 +33184,10 @@ Os números são de capítulos. Para cada termo aparecem, no máximo, os sete em
 **H**
 
 - Hades: [108](#cap-108), [110](#cap-110), [111](#cap-111)
+- Hinários: [5](#cap-5), [95](#cap-95), [103](#cap-103)
 - Hinduísmo: [37](#cap-37), [104](#cap-104), [109](#cap-109), [110](#cap-110), [112](#cap-112), [113](#cap-113), [115](#cap-115)
 - Hórus: [18](#cap-18), [103](#cap-103), [105](#cap-105)
+- Huineng: [41](#cap-41), [101](#cap-101)
 
 **I**
 
@@ -33013,11 +33237,12 @@ Os números são de capítulos. Para cada termo aparecem, no máximo, os sete em
 - Microtúbulos: [119](#cap-119)
 - Mitra: [23](#cap-23), [100](#cap-100), [105](#cap-105)
 - Moisés: [26](#cap-26), [99](#cap-99), [105](#cap-105)
-- Moksha: [39](#cap-39), [42](#cap-42), [109](#cap-109), [110](#cap-110)
+- Moksha: [39](#cap-39), [42](#cap-42), [100](#cap-100), [109](#cap-109), [110](#cap-110)
 - Monismo russelliano: [118](#cap-118), [119](#cap-119)
 
 **N**
 
+- Nahj al-Balagha: [5](#cap-5), [99](#cap-99)
 - Nanã: [77](#cap-77), [86](#cap-86), [87](#cap-87)
 - Nietzsche: [97](#cap-97), [98](#cap-98), [100](#cap-100)
 - Nirvana: [40](#cap-40), [109](#cap-109), [110](#cap-110)
@@ -33030,7 +33255,8 @@ Os números são de capítulos. Para cada termo aparecem, no máximo, os sete em
 - Odù: [53](#cap-53), [54](#cap-54), [57](#cap-57), [58](#cap-58), [103](#cap-103)
 - Ogum e Ògún: [53](#cap-53), [59](#cap-59), [68](#cap-68), [77](#cap-77), [82](#cap-82), [84](#cap-84), [85](#cap-85)
 - Olódùmarè: [53](#cap-53), [54](#cap-54), [55](#cap-55), [56](#cap-56), [67](#cap-67), [76](#cap-76), [79](#cap-79)
-- Orí: [53](#cap-53), [54](#cap-54), [55](#cap-55), [56](#cap-56), [58](#cap-58), [76](#cap-76), [79](#cap-79)
+- Orí: [53](#cap-53), [54](#cap-54), [55](#cap-55), [56](#cap-56), [76](#cap-76), [79](#cap-79), [103](#cap-103)
+- Orikis: [5](#cap-5), [103](#cap-103)
 - Orixás e òrìṣà: [54](#cap-54), [55](#cap-55), [59](#cap-59), [68](#cap-68), [69](#cap-69), [72](#cap-72), [73](#cap-73)
 - Òrúnmìlà: [54](#cap-54), [57](#cap-57), [58](#cap-58), [76](#cap-76), [103](#cap-103)
 - Osíris: [18](#cap-18), [103](#cap-103), [105](#cap-105), [110](#cap-110), [111](#cap-111)
@@ -33079,6 +33305,7 @@ Os números são de capítulos. Para cada termo aparecem, no máximo, os sete em
 - Tao: [5](#cap-5), [44](#cap-44), [97](#cap-97), [101](#cap-101), [106](#cap-106), [115](#cap-115), [120](#cap-120)
 - Taoismo: [5](#cap-5), [44](#cap-44), [104](#cap-104), [115](#cap-115)
 - Teodiceia: [16](#cap-16), [111](#cap-111), [112](#cap-112)
+- Tirukkural: [5](#cap-5), [100](#cap-100)
 - Torá: [5](#cap-5), [27](#cap-27), [28](#cap-28), [99](#cap-99)
 - Trindade: [5](#cap-5), [32](#cap-32), [55](#cap-55), [96](#cap-96), [106](#cap-106)
 
@@ -33107,7 +33334,7 @@ Os números são de capítulos. Para cada termo aparecem, no máximo, os sete em
 **Y**
 
 - Yanomami: [9](#cap-9), [47](#cap-47)
-- Yoga: [38](#cap-38), [39](#cap-39), [100](#cap-100)
+- Yoga: [5](#cap-5), [38](#cap-38), [39](#cap-39), [100](#cap-100)
 
 **Z**
 
@@ -33195,7 +33422,7 @@ Os títulos com endereço podem ser abertos com um clique. Os livros aparecem s�
 - Stanford Encyclopedia of Philosophy. [*Panpsychism*](https://plato.stanford.edu/entries/panpsychism/)
 - Stanford Encyclopedia of Philosophy. [*Russellian Monism*](https://plato.stanford.edu/entries/russellian-monism/)
 - ATMANSPACHER, Harald. Stanford Encyclopedia of Philosophy. [*Quantum Approaches to Consciousness*](https://plato.stanford.edu/entries/qt-consciousness/)
-- Internet Encyclopedia of Philosophy. [*The Hard Problem of Consciousness*](https://iep.utm.edu//hard-con/?no_redirect=true)
+- Internet Encyclopedia of Philosophy. [*Hard Problem of Consciousness*](https://iep.utm.edu/hard-problem-of-conciousness/)
 - PhilPapers. [*The 2020 PhilPapers Survey*](https://survey2020.philpeople.org)
 - ARROYO, Raoni. Em português. [*Consciência e mecânica quântica: uma abordagem filosófica*](https://arxiv.org/pdf/2201.09663)
 
@@ -33214,7 +33441,7 @@ Os títulos com endereço podem ser abertos com um clique. Os livros aparecem s�
 - GAMBINI, Rodolfo; PULLIN, Jorge. 2024. [*Quantum panprotopsychism and the structure and subject-summing combination problem*](https://arxiv.org/html/2409.01368)
 - GAMBINI, Rodolfo; PULLIN, Jorge. 2025. [*Self-consciousness and personal identity in quantum panprotopsychism*](https://arxiv.org/html/2505.11530)
 - GAMBINI, Rodolfo. 2025. [*Quantum panprotopsychism and a consciousness-centered universe*](https://arxiv.org/pdf/2508.04718)
-- GAO, Shan. [*Quantum, consciousness and panpsychism: a solution to the hard problem*](https://web-archive.southampton.ac.uk/cogprints.org/3489/1/qcp.pdf)
+- GAO, Shan. *Quantum, consciousness and panpsychism: a solution to the hard problem*. Cogprints
 - CHALMERS, David; McQUEEN, Kelvin. 2021. [*Consciousness and the Collapse of the Wave Function*](https://arxiv.org/abs/2105.02314)
 - HAMEROFF, Stuart; PENROSE, Roger. 2014. [*Consciousness in the universe: a review of the "Orch OR" theory*](https://pubmed.ncbi.nlm.nih.gov/24070914/)
 - STRØMME, Maria. 2025. **Artigo retratado em 2026.** [*Universal consciousness as foundational field*](https://pubs.aip.org/aip/adv/article/15/11/115319/3372193/Universal-consciousness-as-foundational-field-A)
@@ -33235,7 +33462,7 @@ Os títulos com endereço podem ser abertos com um clique. Os livros aparecem s�
 
 - COGITATE CONSORTIUM. *Nature*, 2025. [*Adversarial testing of global neuronal workspace and integrated information theories of consciousness*](https://pubmed.ncbi.nlm.nih.gov/40307561/)
 - PARNIA, Sam e outros. 2023. [*AWAreness during REsuscitation II (AWARE-II)*](https://pubmed.ncbi.nlm.nih.gov/37423492/)
-- BUTLIN, Patrick; LONG, Robert e outros. 2025. [*Identifying indicators of consciousness in AI systems*](https://escholarship.org/uc/item/9wp8t1n8)
+- BUTLIN, Patrick; LONG, Robert e outros. 2023. [*Consciousness in Artificial Intelligence: Insights from the Science of Consciousness*](https://arxiv.org/abs/2308.08708)
 
 ### Natal, magos e Zeitgeist
 
@@ -33243,7 +33470,7 @@ Os títulos com endereço podem ser abertos com um clique. Os livros aparecem s�
 - [National Geographic, Saturnália e Sol Invictus](https://www.nationalgeographic.com/history/article/christmas-jesus-birthday-ancient-rome-saturnalia-sol-invictus)
 - [National Geographic, os magos](https://www.nationalgeographic.com/history/article/who-were-the-magi-three-kings-wise-men-star-of-bethlehem-jesus-christmas-story-gospel-of-matthew)
 - [Biblical Archaeology Society, quantos reis](https://www.biblicalarchaeology.org/daily/we-three-kings-of-orient-are/)
-- [Skeptic, crítica de Tim Callahan a Zeitgeist](https://www.skeptic.com/eskeptic/09-02-25/)
+- [Skeptic, crítica de Tim Callahan a Zeitgeist](https://archive.skeptic.com/archive/eskeptic/09-02-25/)
 
 ### Star Wars e Jediismo
 
@@ -33253,137 +33480,3 @@ Os títulos com endereço podem ser abertos com um clique. Os livros aparecem s�
 - [Feichtinger, sobre budismo em Star Wars, 2014](https://doi.org/10.1080/14639947.2014.890348)
 - [Charity Commission, decisão de 2016](https://www.gov.uk/government/publications/the-temple-of-the-jedi-order)
 - [Charities Services da Nova Zelândia, decisão de 2015](https://charities.govt.nz/charities-in-new-zealand/legal-decisions/decisions-search/view/jedi-society-incorporated)
-
-## Pendências e notas da edição
-
-### Fontes
-
-O manuscrito anterior trazia citações quebradas, todas ligadas a Star Wars e ao Jediismo. Esses textos foram substituídos por um capítulo único, com fontes conferidas. Os demais capítulos apoiam-se nas obras das [Referências](#referências), sem nota a cada frase.
-
-### O que não pôde ser restaurado
-
-Os capítulos 102 e 103 da numeração antiga não estavam no arquivo. O capítulo sobre o vocabulário da alma foi escrito para cobrir o tema anunciado.
-
-### Datas nos títulos
-
-O ano que acompanha um título indica o começo da tradição, do texto ou do período. "c." significa "por volta de". Tradições orais não recebem data de origem, porque ela não é conhecida. Quando os especialistas divergem, o capítulo explica.
-
-### Da numeração antiga para a nova
-
-| Antigo | Novo |
-|---|---|
-| 9 | [14](#cap-14) |
-| 10 | [15](#cap-15) |
-| 11 | [16](#cap-16) |
-| 12 | [17](#cap-17) |
-| 13 | [18](#cap-18) |
-| 14 | [19](#cap-19) |
-| 15 | [26](#cap-26) |
-| 16 | [27](#cap-27) |
-| 17 | [29](#cap-29) |
-| 18 | [30](#cap-30) |
-| 19 | [31](#cap-31) |
-| 20 | [32](#cap-32) |
-| 21 | [33](#cap-33) |
-| 22 | [34](#cap-34) |
-| 23 | [35](#cap-35) |
-| 24 | [37](#cap-37) |
-| 25 | [38](#cap-38) |
-| 26 | [39](#cap-39) |
-| 27 | [40](#cap-40) |
-| 28 | [41](#cap-41) |
-| 29 | [42](#cap-42) |
-| 30 | [43](#cap-43) |
-| 31 | [44](#cap-44) |
-| 32 | [45](#cap-45) |
-| 33 | [47](#cap-47) |
-| 34 | [48](#cap-48) |
-| 35 | [49](#cap-49) |
-| 36 | [50](#cap-50) |
-| 37 | [52](#cap-52) |
-| 38 | [53](#cap-53) |
-| 39 | [61](#cap-61) |
-| 40 | [62](#cap-62) |
-| 41 | [63](#cap-63) |
-| 42 | [64](#cap-64) |
-| 43 | [65](#cap-65) |
-| 44 | [66](#cap-66) |
-| 45 | [67](#cap-67) |
-| 46 | [68](#cap-68) |
-| 47 | [75](#cap-75) |
-| 48 | [72](#cap-72) |
-| 49 | [73](#cap-73) |
-| 50 | [54](#cap-54) |
-| 51 | [58](#cap-58) |
-| 52 | [59](#cap-59) |
-| 53 | [69](#cap-69) |
-| 54 | [70](#cap-70) |
-| 55 | [71](#cap-71) |
-| 56 | [76](#cap-76) |
-| 57 | [77](#cap-77) |
-| 58 | [78](#cap-78) |
-| 59 | [79](#cap-79) |
-| 60 | [80](#cap-80) |
-| 61 | [81](#cap-81) |
-| 62 | [82](#cap-82) |
-| 63 | [83](#cap-83) |
-| 64 | [84](#cap-84) |
-| 65 | [85](#cap-85) |
-| 66 | [86](#cap-86) |
-| 67 | [87](#cap-87) |
-| 68 | [88](#cap-88) |
-| 69 | [89](#cap-89) |
-| 70 | [90](#cap-90) |
-| 71 | [91](#cap-91) |
-| 72 | [92](#cap-92) |
-| 73 | [56](#cap-56) |
-| 74 | [55](#cap-55) |
-| 75 | [57](#cap-57) |
-| 76 | [60](#cap-60) |
-| 77 | [93](#cap-93) |
-| 78 | [94](#cap-94) |
-| 79 | [114](#cap-114) |
-| 80 | [118](#cap-118) |
-| 81 | [120](#cap-120) |
-| 82 | [97](#cap-97) |
-| 83 | [97](#cap-97) |
-| 84 | [97](#cap-97) |
-| 85 | [111](#cap-111) |
-| 86 | [109](#cap-109) |
-| 87 | [106](#cap-106) |
-| 88 | [97](#cap-97) |
-| 89 | [97](#cap-97) |
-| 90 | [97](#cap-97) |
-| 91 | [97](#cap-97) |
-| 92 | [97](#cap-97) |
-| 93 | [97](#cap-97) |
-| 94 | [97](#cap-97) |
-| 95 | [97](#cap-97) |
-| 96 | [97](#cap-97) |
-| 97 | [97](#cap-97) |
-| 98 | [97](#cap-97) |
-| 99 | [97](#cap-97) |
-| 100 | [97](#cap-97) |
-| 101 | [116](#cap-116) |
-| 104 | [108](#cap-108) |
-| 105 | [110](#cap-110) |
-| 106 | [116](#cap-116) |
-| 107 | [117](#cap-117) |
-| 108 | [117](#cap-117) |
-| 109 | [117](#cap-117) |
-| 110 | [120](#cap-120) |
-| 111 | [115](#cap-115) |
-| 112 | [112](#cap-112) |
-| 113 | [113](#cap-113) |
-
-### Histórico
-
-| Versão | Data | Mudança |
-|---|---|---|
-| 1.0 | 2025-08-06 | Esboço inicial |
-| 2.113 | 2026 | Expansão por capítulos |
-| 3.0 | 2026-12-25 | Reorganização em partes, numeração única, sumário e índice com links, novos capítulos, linha do tempo e conclusão |
-| 3.1 | 2026-12-25 | Capa, nota do autor, livros sagrados em profundidade, capítulos ampliados, filosofias antigas, Star Wars em um só capítulo, datas nos títulos |
-| 3.2 | 2026-12-25 | Nove capítulos sobre consciência reescritos em cinco, com pampsiquismo antigo, moderno e quântico e referências em links |
-| 3.3 | 2026-12-25 | Revisão editorial: remissões, datas, grafia de pampsiquismo, índice e referências com endereço visível |
-| 3.4 | 2026-12-25 | Vinte e duas fichas novas de livros, com Antigo e Novo Testamento livro por livro, e princípios dos Jedi e dos Sith com suas origens |
