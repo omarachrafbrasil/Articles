@@ -2,8 +2,9 @@
 File: Enciclopedia_das_Religioes.md
 Author: Omar Achraf
 Date: 2025-08-06   Updated: 2026-12-25
-Version: 3.7
+Version: 3.9
 Description: Encyclopedia of world religions, spiritual traditions and sacred books.
+License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
 Extra files (same folder): Religions_capa.png, Religions_qr_pix.png, Religions_fig1_fases.png, Religions_fig2_tradicoes.png
 -->
 
@@ -26,7 +27,7 @@ Extra files (same folder): Religions_capa.png, Religions_qr_pix.png, Religions_f
 <hr style="border:0;border-top:3px solid #c1440e;margin:0 0 12px 0;">
 
 <table style="width:100%;border:none;border-collapse:collapse;"><tr style="border:none;background:none;">
-<td style="border:none;vertical-align:bottom;width:52%;"><span style="font-size:20px;font-weight:bold;letter-spacing:2px;color:#1f3a5f;">OMAR ACHRAF</span><br><span style="font-size:12px;color:#4a5568;">Ver. 25/dez/2026 · Distribuição gratuita</span></td>
+<td style="border:none;vertical-align:bottom;width:52%;"><span style="font-size:20px;font-weight:bold;letter-spacing:2px;color:#1f3a5f;">OMAR ACHRAF</span><br><span style="font-size:12px;color:#4a5568;">Ver. 25/dez/2026 · Distribuição gratuita · CC BY-NC-SA 4.0</span></td>
 <td style="border:none;vertical-align:top;width:28%;font-size:12px;color:#4a5568;"><strong>APOIE ESTE MATERIAL</strong><br><br>Se este conteúdo te foi útil, considere um PIX de qualquer valor como doação de apoio.</td>
 <td style="border:none;width:20%;text-align:right;"><img src="Religions_qr_pix.png" alt="QR code do PIX para doação" style="width:120px;"></td>
 </tr></table>
@@ -41,7 +42,9 @@ Extra files (same folder): Religions_capa.png, Religions_qr_pix.png, Religions_f
 
 **Não sou teólogo.** Também não sou historiador, antropólogo nem sacerdote de nenhuma das religiões tratadas aqui. Venho da Engenharia de Computação e sou um leitor curioso que quis entender, em um só lugar, no que a humanidade acreditou e acredita.
 
-Foram cerca de quinze meses juntando leituras, dúvidas e anotações. Para transformar isso em texto, **usei inteligência artificial** na pesquisa, na organização e na redação. Fiz isso porque queria reunir o que está espalhado em centenas de livros e páginas em um PDF gratuito, que qualquer pessoa pudesse ler.
+Esta enciclopédia nasceu de uma falta de conversa. Eu morava sozinho, a trabalho, em outra cidade, longe dos velhos amigos com quem se fala de tudo, sem tabu e sem pressa. E o assunto era justamente daqueles que pedem companhia: Deus, a morte, a alma, o que cada povo respondeu e por que respondeu assim.
+
+Levei as perguntas para a **inteligência artificial**. Ela não substitui um amigo, mas estava ali a qualquer hora e não se cansava de mais um "e por quê?". Uma pergunta puxou outra, e, em cerca de quinze meses, a conversa virou livro. Usei a ferramenta para pesquisar, comparar ideias, organizar e também **redigir** o texto. As perguntas, as escolhas e a responsabilidade são minhas.
 
 Isso tem uma consequência que o leitor precisa conhecer. A ferramenta ajuda muito e também erra. Houve esforço para conferir datas, separar fato de tradição e indicar fontes, mas o texto não passou por revisão de especialistas. **Trate-o como ponto de partida, e não como autoridade.** Para estudo acadêmico, citação ou decisão pessoal importante, confira nas obras indicadas nas [Referências](#referências) e converse com quem vive cada tradição.
 
@@ -49,7 +52,21 @@ Isso tem uma consequência que o leitor precisa conhecer. A ferramenta ajuda mui
 
 Se alguma passagem descrever mal a sua fé, a falha é do texto, e não intenção de ofender. Correções são bem-vindas.
 
-O material é gratuito. Quem quiser apoiar encontra na capa um QR code para doação.
+O material é gratuito, para que qualquer pessoa possa ler. Quem quiser apoiar encontra na capa um QR code para doação.
+
+E, se estas páginas lhe derem vontade de conversar sobre o assunto com alguém, sem tabu e sem pressa, elas já cumpriram boa parte do que eu queria.
+
+### Licença
+
+© 2026 Omar Achraf. Esta enciclopédia é gratuita e está sob a licença [Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br).
+
+**Você pode** copiar, imprimir, compartilhar, traduzir e adaptar, desde que:
+
+- cite o autor, inclua o link da licença e indique as mudanças que fizer;
+- não use o material para fins comerciais;
+- distribua o que criar a partir dele sob a mesma licença.
+
+Marcas, imagens e obras de terceiros mencionadas pertencem aos seus titulares e não estão incluídas nesta licença.
 
 ---
 
